@@ -1,0 +1,57 @@
+/* Trove plugin strings — English */
+
+"trove.title" = "Object Storage";
+"trove.buckets.title" = "Buckets";
+"trove.buckets.empty.title" = "No buckets";
+"trove.buckets.empty.description" = "The selected connection has no visible buckets.";
+"trove.objects.noBucket.title" = "Select a bucket";
+"trove.objects.noBucket.description" = "Pick a bucket in the sidebar to browse its objects.";
+"trove.objects.empty.title" = "Empty folder";
+"trove.objects.empty.description" = "Upload a file to get started.";
+"trove.no.connection.title" = "No connection yet";
+"trove.no.connection.description" = "Add an Alibaba Cloud OSS connection to start browsing your buckets.";
+"trove.connection.select" = "Select connection";
+"trove.connection.new" = "New connection";
+"trove.connection.edit" = "Edit connection";
+"trove.loading" = "Loading…";
+
+"trove.action.refresh" = "Refresh";
+"trove.action.upload" = "Upload";
+"trove.action.download" = "Download";
+"trove.action.delete" = "Delete";
+"trove.action.copyURL" = "Copy signed URL";
+"trove.action.open" = "Open";
+"trove.action.loadMore" = "Load more";
+"trove.action.addConnection" = "Add connection";
+"trove.action.edit" = "Edit";
+"trove.action.testConnection" = "Test connection";
+"trove.action.save" = "Save";
+"trove.action.cancel" = "Cancel";
+
+"trove.field.name" = "Name";
+"trove.field.endpoint" = "Endpoint";
+"trove.field.region" = "Region";
+"trove.field.accessKeyID" = "AccessKey ID";
+"trove.field.accessKeySecret" = "AccessKey Secret";
+"trove.field.securityToken" = "STS Token";
+"trove.field.defaultBucket" = "Default bucket";
+"trove.field.secret.placeholder" = "Paste the AccessKey secret";
+"trove.field.secret.keep" = "Leave empty to keep the saved secret";
+"trove.field.optional" = "Optional";
+
+"trove.delete.confirm.title" = "Delete selected items?";
+"trove.delete.confirm.message" = "%d item(s) will be permanently deleted.";
+"trove.error.invalidProfile" = "Fill in name, endpoint and AccessKey ID first.";
+"trove.error.missingSecret" = "Enter the AccessKey secret (or save it once).";
+
+"trove.status.bucketsCount" = "%d bucket(s) connected";
+"trove.status.objectsCount" = "%d item(s)";
+"trove.status.uploaded" = "Uploaded %d file(s)";
+"trove.status.downloaded" = "Downloaded %@";
+"trove.status.deleted" = "Deleted %d object(s)";
+"trove.status.copied" = "Signed URL copied to clipboard";
+
+"trove.settings.title" = "Object Storage";
+"trove.settings.connections" = "Connections";
+"trove.settings.active" = "Active";
+"trove.settings.hint" = "AccessKey secrets are stored in the macOS Keychain. Trove keeps only endpoint and key IDs in its data folder.";

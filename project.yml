@@ -1,0 +1,401 @@
+name: Trove
+options:
+  minimumXcodeGenVersion: 2.40.0
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: Y6HZ9JJYV6
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+packages:
+  LumiKernel:
+    url: https://github.com/lumi-softworks/LumiKernel.git
+    from: 1.1.3
+  LumiFactory:
+    url: https://github.com/lumi-softworks/LumiFactory.git
+    from: 1.7.10
+  LumiProviders:
+    url: https://github.com/lumi-softworks/LumiProviders.git
+    from: 1.28.4
+  LumiSettings:
+    url: https://github.com/lumi-softworks/LumiSettings.git
+    from: 1.1.3
+  LumiUI:
+    url: https://github.com/lumi-softworks/LumiUI.git
+    from: 1.19.4
+  LumiKitAgentTool:
+    url: https://github.com/lumi-softworks/LumiKitAgentTool.git
+    from: 1.0.7
+  LumiProviderToolManager:
+    url: https://github.com/lumi-softworks/LumiProviderToolManager.git
+    from: 1.0.5
+  LumiPluginRootView:
+    url: https://github.com/lumi-softworks/LumiPluginRootView.git
+    from: 1.3.5
+  LumiChat:
+    url: https://github.com/lumi-softworks/LumiChat.git
+    exactVersion: 1.4.2
+  LumiKitLLM:
+    url: https://github.com/lumi-softworks/LumiKitLLM.git
+    exactVersion: 1.2.1
+  LumiKitMessageList:
+    url: https://github.com/lumi-softworks/LumiKitMessageList.git
+    exactVersion: 1.0.1
+  LumiKitMarkdown:
+    url: https://github.com/lumi-softworks/LumiKitMarkdown.git
+    exactVersion: 1.0.2
+  LumiKitDownload:
+    url: https://github.com/lumi-softworks/LumiKitDownload.git
+    exactVersion: 1.0.0
+  LumiKitKeychain:
+    url: https://github.com/lumi-softworks/LumiKitKeychain.git
+    exactVersion: 1.0.2
+  LumiLocalization:
+    url: https://github.com/lumi-softworks/LumiLocalization.git
+    exactVersion: 1.0.4
+  LumiLogging:
+    url: https://github.com/lumi-softworks/LumiLogging.git
+    exactVersion: 1.0.4
+  LumiPluginAbout:
+    url: https://github.com/lumi-softworks/LumiPluginAbout.git
+    exactVersion: 3.1.2
+  LumiPluginConversationList:
+    url: https://github.com/lumi-softworks/LumiPluginConversationList.git
+    exactVersion: 1.0.2
+  LumiPluginConversationNew:
+    url: https://github.com/lumi-softworks/LumiPluginConversationNew.git
+    exactVersion: 1.0.1
+  LumiPluginSettingGeneral:
+    url: https://github.com/lumi-softworks/LumiPluginSettingGeneral.git
+    exactVersion: 1.4.1
+  LumiPluginSettingView:
+    url: https://github.com/lumi-softworks/LumiPluginSettingView.git
+    exactVersion: 1.0.7
+  LumiPluginThemeManager:
+    url: https://github.com/lumi-softworks/LumiPluginThemeManager.git
+    exactVersion: 1.0.5
+  LumiPluginThemePack:
+    url: https://github.com/lumi-softworks/LumiPluginThemePack.git
+    exactVersion: 1.2.5
+  LumiProviderAgentLoop:
+    url: https://github.com/lumi-softworks/LumiProviderAgentLoop.git
+    exactVersion: 1.0.1
+  LumiProviderConversationInputBlock:
+    url: https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git
+    exactVersion: 1.0.0
+  LumiProviderLifecycleHooks:
+    url: https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git
+    exactVersion: 1.0.0
+  LumiProviderLLMContext:
+    url: https://github.com/lumi-softworks/LumiProviderLLMContext.git
+    exactVersion: 1.0.0
+  LumiProviderLLMManager:
+    url: https://github.com/lumi-softworks/LumiProviderLLMManager.git
+    exactVersion: 1.0.0
+  LumiProviderMessage:
+    url: https://github.com/lumi-softworks/LumiProviderMessage.git
+    exactVersion: 1.0.2
+  LumiProviderMessageRendering:
+    url: https://github.com/lumi-softworks/LumiProviderMessageRendering.git
+    exactVersion: 1.0.0
+  LumiProviderMessageStreaming:
+    url: https://github.com/lumi-softworks/LumiProviderMessageStreaming.git
+    exactVersion: 1.0.0
+  LumiProviderPromptSuggestionExecutor:
+    url: https://github.com/lumi-softworks/LumiProviderPromptSuggestionExecutor.git
+    exactVersion: 1.0.1
+  LumiThemePack:
+    url: https://github.com/lumi-softworks/LumiThemePack.git
+    exactVersion: 1.2.1
+  LumiPluginLLMProviderAiRouter:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderAiRouter.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderAliyun:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderAliyun.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderAnthropic:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderAnthropic.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderCommandCode:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderCommandCode.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderDeepSeek:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderDeepSeek.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderFeifeimiao:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderFeifeimiao.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderFlyMux:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderFlyMux.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderHappyCode:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderHappyCode.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderHyperAPI:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderHyperAPI.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderKimiCode:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderKimiCode.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderLPgpt:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderLPgpt.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderMegaLLM:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderMegaLLM.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderMiniMax:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderMiniMax.git
+    exactVersion: 1.0.1
+  LumiPluginLLMProviderOpenCode:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderOpenCode.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderOpenRouter:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderOpenRouter.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderStepFun:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderStepFun.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderSublyx:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderSublyx.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderTencent:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderTencent.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderXiaomi:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderXiaomi.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderXybbz:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderXybbz.git
+    exactVersion: 1.0.0
+  LumiPluginLLMProviderZhipu:
+    url: https://github.com/lumi-softworks/LumiPluginLLMProviderZhipu.git
+    exactVersion: 1.0.0
+  PluginAliyunOSS:
+    path: Packages/PluginAliyunOSS
+  PluginChatEmptyState:
+    path: Packages/PluginChatEmptyState
+  ProviderExternalFile:
+    path: Packages/ProviderExternalFile
+  ProviderLegacyData:
+    path: Packages/ProviderLegacyData
+  ProviderWebServer:
+    path: Packages/ProviderWebServer
+
+targets:
+  Trove:
+    type: application
+    platform: macOS
+    sources:
+      - path: TroveApp
+    dependencies:
+      - package: LumiFactory
+        product: LumiFactory
+      - package: LumiKernel
+        product: KernelCore
+      - package: LumiPluginRootView
+        product: WorkbenchRootView
+      - package: LumiKitLLM
+        product: KitLLM
+      - package: LumiUI
+        product: LumiUI
+      - package: LumiSettings
+        product: ProviderSettingView
+      - package: LumiProviderToolManager
+        product: ProviderToolManager
+      - package: LumiProviderAgentLoop
+        product: ProviderAgentLoop
+      - package: LumiProviderConversationInputBlock
+        product: ProviderConversationInputBlock
+      - package: LumiProviderLifecycleHooks
+        product: ProviderLifecycleHooks
+      - package: LumiProviderLLMContext
+        product: ProviderLLMContext
+      - package: LumiProviderLLMManager
+        product: ProviderLLMManager
+      - package: LumiProviderMessage
+        product: ProviderMessage
+      - package: LumiProviderMessageRendering
+        product: ProviderMessageRendering
+      - package: LumiProviderMessageStreaming
+        product: ProviderMessageStreaming
+      - package: LumiProviderPromptSuggestionExecutor
+        product: ProviderPromptSuggestionExecutor
+      - package: LumiProviders
+        product: ProviderActivityBar
+      - package: LumiProviders
+        product: ProviderAgentRules
+      - package: LumiProviders
+        product: ProviderChatSection
+      - package: LumiProviders
+        product: ProviderCommand
+      - package: LumiProviders
+        product: ProviderContentView
+      - package: LumiProviders
+        product: ProviderConversation
+      - package: LumiProviders
+        product: ProviderConversationInput
+      - package: LumiProviders
+        product: ProviderDeveloperMode
+      - package: LumiProviders
+        product: ProviderDocsView
+      - package: LumiProviders
+        product: ProviderIdleTime
+      - package: LumiProviders
+        product: ProviderNetwork
+      - package: LumiProviders
+        product: ProviderProject
+      - package: LumiProviders
+        product: ProviderPromptSuggestion
+      - package: LumiProviders
+        product: ProviderRailView
+      - package: LumiProviders
+        product: ProviderRootView
+      - package: LumiProviders
+        product: ProviderSkill
+      - package: LumiProviders
+        product: ProviderStorage
+      - package: LumiProviders
+        product: ProviderTheme
+      - package: LumiProviders
+        product: ProviderUninstall
+      - package: LumiPluginAbout
+        product: PluginAbout
+      - package: LumiPluginConversationList
+        product: PluginConversationList
+      - package: LumiPluginConversationNew
+        product: PluginConversationNew
+      - package: LumiPluginSettingGeneral
+        product: PluginSettingGeneral
+      - package: LumiPluginSettingView
+        product: PluginSettingView
+      - package: LumiPluginThemeManager
+        product: PluginThemeManager
+      - package: LumiPluginThemePack
+        product: PluginThemePack
+      - package: LumiChat
+        product: PluginChatFileAttachment
+      - package: LumiChat
+        product: PluginChatScreenshot
+      - package: LumiChat
+        product: PluginConversationBehavior
+      - package: LumiChat
+        product: PluginConversationCacheHitRate
+      - package: LumiChat
+        product: PluginConversationElapsedTime
+      - package: LumiChat
+        product: PluginConversationExport
+      - package: LumiChat
+        product: PluginConversationFork
+      - package: LumiChat
+        product: PluginConversationInput
+      - package: LumiChat
+        product: PluginConversationMode
+      - package: LumiChat
+        product: PluginConversationSpeed
+      - package: LumiChat
+        product: PluginConversationState
+      - package: LumiChat
+        product: PluginConversationStats
+      - package: LumiChat
+        product: PluginConversationTitle
+      - package: LumiChat
+        product: PluginConversationTokenUsage
+      - package: LumiChat
+        product: PluginConversationVerbosity
+      - package: LumiChat
+        product: PluginLLMContext
+      - package: LumiChat
+        product: PluginLLMProviderOpenAI
+      - package: LumiChat
+        product: PluginLLMProviderSettings
+      - package: LumiChat
+        product: PluginMessageListStandard
+      - package: LumiChat
+        product: PluginMessageRenderer
+      - package: LumiChat
+        product: PluginMessageSender
+      - package: LumiChat
+        product: PluginModelSelector
+      - package: LumiChat
+        product: PluginSkill
+      - package: LumiChat
+        product: PluginToolActivity
+      - package: LumiPluginLLMProviderAiRouter
+        product: PluginLLMProviderAiRouter
+      - package: LumiPluginLLMProviderAliyun
+        product: PluginLLMProviderAliyun
+      - package: LumiPluginLLMProviderAnthropic
+        product: PluginLLMProviderAnthropic
+      - package: LumiPluginLLMProviderCommandCode
+        product: PluginLLMProviderCommandCode
+      - package: LumiPluginLLMProviderDeepSeek
+        product: PluginLLMProviderDeepSeek
+      - package: LumiPluginLLMProviderFeifeimiao
+        product: PluginLLMProviderFeifeimiao
+      - package: LumiPluginLLMProviderFlyMux
+        product: PluginLLMProviderFlyMux
+      - package: LumiPluginLLMProviderHappyCode
+        product: PluginLLMProviderHappyCode
+      - package: LumiPluginLLMProviderHyperAPI
+        product: PluginLLMProviderHyperAPI
+      - package: LumiPluginLLMProviderKimiCode
+        product: PluginLLMProviderKimiCode
+      - package: LumiPluginLLMProviderLPgpt
+        product: PluginLLMProviderLPgpt
+      - package: LumiPluginLLMProviderMegaLLM
+        product: PluginLLMProviderMegaLLM
+      - package: LumiPluginLLMProviderMiniMax
+        product: PluginLLMProviderMiniMax
+      - package: LumiPluginLLMProviderOpenCode
+        product: PluginLLMProviderOpenCode
+      - package: LumiPluginLLMProviderOpenRouter
+        product: PluginLLMProviderOpenRouter
+      - package: LumiPluginLLMProviderStepFun
+        product: PluginLLMProviderStepFun
+      - package: LumiPluginLLMProviderSublyx
+        product: PluginLLMProviderSublyx
+      - package: LumiPluginLLMProviderTencent
+        product: PluginLLMProviderTencent
+      - package: LumiPluginLLMProviderXiaomi
+        product: PluginLLMProviderXiaomi
+      - package: LumiPluginLLMProviderXybbz
+        product: PluginLLMProviderXybbz
+      - package: LumiPluginLLMProviderZhipu
+        product: PluginLLMProviderZhipu
+      - package: LumiThemePack
+        product: LumiThemePack
+      - package: PluginAliyunOSS
+        product: PluginAliyunOSS
+      - package: PluginChatEmptyState
+        product: PluginChatEmptyState
+      - package: ProviderExternalFile
+        product: ProviderExternalFile
+      - package: ProviderLegacyData
+        product: ProviderLegacyData
+      - package: ProviderWebServer
+        product: ProviderWebServer
+    settings:
+      base:
+        PRODUCT_NAME: Trove
+        PRODUCT_BUNDLE_IDENTIFIER: com.coffic.trove
+        INFOPLIST_FILE: TroveApp/Trove-Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_ENTITLEMENTS: TroveApp/App.entitlements
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        COMBINE_HIDPI_IMAGES: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"

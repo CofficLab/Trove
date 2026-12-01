@@ -1,0 +1,19 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+
+# Finder metadata
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+.build/
+SourcePackages/
+Packages/*/Package.resolved
+!Trove.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# Test / build artifacts
+*.xcresult
+Package.resolved.orig

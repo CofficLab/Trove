@@ -1,0 +1,1635 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03CF5D4A04D18D889F4E1FD7 /* PluginConversationState in Frameworks */ = {isa = PBXBuildFile; productRef = 00C6411BE8EAC4E8CBA5C299 /* PluginConversationState */; };
+		0634EAB110F8F53F6F1177D3 /* ProviderChatSection in Frameworks */ = {isa = PBXBuildFile; productRef = 12BD16171C42EC30E76974A2 /* ProviderChatSection */; };
+		063CC5FF05E2CB4B19F3BA57 /* PluginLLMProviderOpenAI in Frameworks */ = {isa = PBXBuildFile; productRef = C4AD3AF5CBCB980CC76F9FDF /* PluginLLMProviderOpenAI */; };
+		0641A4F3C91851C215F37E08 /* PluginChatEmptyState in Frameworks */ = {isa = PBXBuildFile; productRef = 1CB19DAE45416746529C2A3C /* PluginChatEmptyState */; };
+		089DD7CAA224CF78E2AEA879 /* ProviderProject in Frameworks */ = {isa = PBXBuildFile; productRef = 27C7A87CF90D439C471156A1 /* ProviderProject */; };
+		09174790A3ECB3F2C6B20C9F /* ProviderSkill in Frameworks */ = {isa = PBXBuildFile; productRef = CBECA986C844414950AD3C9F /* ProviderSkill */; };
+		11598042D9A0A733CD2EB58F /* LumiUI in Frameworks */ = {isa = PBXBuildFile; productRef = B41EE7013872B5D4955EA456 /* LumiUI */; };
+		116B193623AF19F280A321BD /* ProviderLegacyData in Frameworks */ = {isa = PBXBuildFile; productRef = 6500138886800F3E9608B716 /* ProviderLegacyData */; };
+		13BBFC547B88EB015EDD5F78 /* PluginMessageListStandard in Frameworks */ = {isa = PBXBuildFile; productRef = 93122462BC876ED12F42D9B4 /* PluginMessageListStandard */; };
+		13D62EB6397842DE2851785D /* PluginAbout in Frameworks */ = {isa = PBXBuildFile; productRef = 9FB775A7AE5E486CC3A6CD7B /* PluginAbout */; };
+		163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAliyun in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFDF51210EAEE415783B3A9 /* PluginLLMProviderAliyun */; };
+		1D2D0CD4D4E6194B94E1D301 /* PluginLLMProviderAiRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 93A89BC7884686B3D42C01B7 /* PluginLLMProviderAiRouter */; };
+		24B68E6F41451DD3F47E42A2 /* ProviderAgentLoop in Frameworks */ = {isa = PBXBuildFile; productRef = 2CCB7158F307DB3132FF26A6 /* ProviderAgentLoop */; };
+		24B883CA51A7D18DB14D9F45 /* PluginConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 209D2BC0F374B12B00CAAB7B /* PluginConversationInput */; };
+		2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderSettings in Frameworks */ = {isa = PBXBuildFile; productRef = 13DE9B42CBD617397760B0CC /* PluginLLMProviderSettings */; };
+		2D90C1A6438F4E8A5E5A7572 /* LumiFactory in Frameworks */ = {isa = PBXBuildFile; productRef = CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */; };
+		2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderOpenCode in Frameworks */ = {isa = PBXBuildFile; productRef = 589F0CF57F6790638C4BBC41 /* PluginLLMProviderOpenCode */; };
+		3074AD76631B76D175B5887A /* PluginConversationList in Frameworks */ = {isa = PBXBuildFile; productRef = F03D3499E4EBCF90A1921D93 /* PluginConversationList */; };
+		33A61D62D3C69E2BE76A1A8D /* ProviderStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 3E1D766956618A82550303D2 /* ProviderStorage */; };
+		365DD03CD215632148A6CC77 /* PluginAliyunOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 44608546DACFBDB5B319B8EA /* PluginAliyunOSS */; };
+		3796B623ED24E83819155C7A /* PluginThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = A92A9F721B5BFFFAE38C2CA6 /* PluginThemePack */; };
+		37B98141CA1F6B0EE1663702 /* ProviderNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D8E805F60D25DE22530F336 /* ProviderNetwork */; };
+		387923FEFC34D6C0FB988D04 /* PluginSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = D5A1955BD4259D68300D3C22 /* PluginSettingView */; };
+		3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 70E2098E16B1BCA9098AED4F /* PluginLLMProviderOpenRouter */; };
+		41B29047BC9185345C61C79A /* ProviderConversation in Frameworks */ = {isa = PBXBuildFile; productRef = 8F3AFB889CB030E1F536C1EA /* ProviderConversation */; };
+		43A86390DE9E93CC0E42BEDC /* PluginChatFileAttachment in Frameworks */ = {isa = PBXBuildFile; productRef = 053E4907441D26C1A70C1159 /* PluginChatFileAttachment */; };
+		486921C2AB13FA48C4535177 /* PluginSettingGeneral in Frameworks */ = {isa = PBXBuildFile; productRef = 1524A12F522306BCC27839D4 /* PluginSettingGeneral */; };
+		48DFA572D5AFC8872BE11D38 /* ProviderLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = B16CC37749C0710EB123967C /* ProviderLLMContext */; };
+		4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderMegaLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 83F9300EAF51F2C6A23292D6 /* PluginLLMProviderMegaLLM */; };
+		4F0054B43F7F76A85C273100 /* ProviderWebServer in Frameworks */ = {isa = PBXBuildFile; productRef = 5B1B4241448FAC1159AE50D0 /* ProviderWebServer */; };
+		4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMiniMax in Frameworks */ = {isa = PBXBuildFile; productRef = 984BB15ABCD74B605AC0F0A9 /* PluginLLMProviderMiniMax */; };
+		50F1FE0AA462B6F80A933DE0 /* ProviderLifecycleHooks in Frameworks */ = {isa = PBXBuildFile; productRef = 55D6ECCD3D8952A36F08E848 /* ProviderLifecycleHooks */; };
+		511BBAE48E052352CE0666BC /* LumiThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = E8D57DFAA6F1AB170D5E2B86 /* LumiThemePack */; };
+		55D2D6D6E6A353F16E8E660E /* PluginLLMProviderTencent in Frameworks */ = {isa = PBXBuildFile; productRef = A5C5F3FE4C6D228A11A80DE6 /* PluginLLMProviderTencent */; };
+		5A68F45BD78C025C25D3C82F /* ProviderDocsView in Frameworks */ = {isa = PBXBuildFile; productRef = C83E13E62A37884578FF16CB /* ProviderDocsView */; };
+		5D05C2576372B49C1C701EF1 /* PluginConversationElapsedTime in Frameworks */ = {isa = PBXBuildFile; productRef = 07AC44E09738EAB2885A5462 /* PluginConversationElapsedTime */; };
+		5E09E6652E0F6E695E53B8F2 /* ProviderTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 6D5CE5D9D59BAB364AF8C92E /* ProviderTheme */; };
+		5EA7D731A49AA23607CABA69 /* PluginLLMProviderAnthropic in Frameworks */ = {isa = PBXBuildFile; productRef = 12D345379BCA18890094E22A /* PluginLLMProviderAnthropic */; };
+		60F4B25826D1D66B14B96F1D /* PluginLLMProviderHappyCode in Frameworks */ = {isa = PBXBuildFile; productRef = 654F8095FCE4693B8C9AA392 /* PluginLLMProviderHappyCode */; };
+		62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderXiaomi in Frameworks */ = {isa = PBXBuildFile; productRef = 15EE74BC326ADC860A80DB60 /* PluginLLMProviderXiaomi */; };
+		6536C247EE80073730C321E7 /* ProviderConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 4011C04A4F712B0971E0AEEC /* ProviderConversationInput */; };
+		65DF8F24D8D01C7FC2AB9026 /* PluginChatScreenshot in Frameworks */ = {isa = PBXBuildFile; productRef = A5EE0B57C5C7014563C9063C /* PluginChatScreenshot */; };
+		69126F3E62E1E7941153C794 /* ProviderMessageStreaming in Frameworks */ = {isa = PBXBuildFile; productRef = 91FA2339D2849C2CC89CCEA4 /* ProviderMessageStreaming */; };
+		6B13422343EFEE633DFC65E3 /* ProviderContentView in Frameworks */ = {isa = PBXBuildFile; productRef = 2FFD4E38E8834A5503D7A960 /* ProviderContentView */; };
+		6CA3FED38557BB386EB68B2A /* ProviderIdleTime in Frameworks */ = {isa = PBXBuildFile; productRef = 8C28CE0A397DA6AC210988CC /* ProviderIdleTime */; };
+		72183197AA5B251DB7CA8856 /* PluginConversationExport in Frameworks */ = {isa = PBXBuildFile; productRef = 68F524D34FFF0883A03B6E26 /* PluginConversationExport */; };
+		76753AE76FB8CC5E29BDBA53 /* ProviderLLMManager in Frameworks */ = {isa = PBXBuildFile; productRef = 04CE8693CE21439078190D83 /* ProviderLLMManager */; };
+		7BCC499475E98F32D9B49098 /* ProviderRailView in Frameworks */ = {isa = PBXBuildFile; productRef = D64FA992C76D5F9527843448 /* ProviderRailView */; };
+		7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHyperAPI in Frameworks */ = {isa = PBXBuildFile; productRef = D593AF06C20062FDE607B078 /* PluginLLMProviderHyperAPI */; };
+		7F4BA473DBC8C8C348478CE6 /* PluginConversationBehavior in Frameworks */ = {isa = PBXBuildFile; productRef = A929E8F9B7CA9DE149B9C468 /* PluginConversationBehavior */; };
+		80FBAA4626309627A9A05042 /* TroveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AB3E897917FD2A552BCBF5 /* TroveApp.swift */; };
+		8249D23F72AA15E5564AA641 /* ProviderToolManager in Frameworks */ = {isa = PBXBuildFile; productRef = DD48351F0AC7932219C85239 /* ProviderToolManager */; };
+		845DECBF4CA33015AC6C1E5F /* PluginLLMProviderDeepSeek in Frameworks */ = {isa = PBXBuildFile; productRef = 257D334F803A002DC0886E59 /* PluginLLMProviderDeepSeek */; };
+		86719E5A20A018479144DF5F /* PluginConversationTokenUsage in Frameworks */ = {isa = PBXBuildFile; productRef = 89148045077A45D9ED57675A /* PluginConversationTokenUsage */; };
+		8AAE43469E777714F5B5A622 /* TroveChatSuggestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48DA925C9CB124635B794941 /* TroveChatSuggestions.swift */; };
+		8B86832091F88F0C32A909BD /* PluginMessageRenderer in Frameworks */ = {isa = PBXBuildFile; productRef = 66AC8289EBA7463FB0B469C2 /* PluginMessageRenderer */; };
+		90268355C365840642D68157 /* ProviderSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = B5D809E351AA51799112CAC7 /* ProviderSettingView */; };
+		92E1C51351113DD6284B009B /* PluginLLMProviderFlyMux in Frameworks */ = {isa = PBXBuildFile; productRef = 256E86EF9BF58AC257C6F42F /* PluginLLMProviderFlyMux */; };
+		9385D8AD59E3487EA69230ED /* PluginLLMProviderKimiCode in Frameworks */ = {isa = PBXBuildFile; productRef = 6B11D232EC655241D33D448D /* PluginLLMProviderKimiCode */; };
+		9737C2CB94698F6076EDA930 /* TroveHostManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */; };
+		98A68A204714181B77D91DD7 /* PluginConversationFork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D9441299315DE3358A207B8 /* PluginConversationFork */; };
+		A2D79C5A26B880E61269DBF4 /* ProviderPromptSuggestion in Frameworks */ = {isa = PBXBuildFile; productRef = 8C0DD80D484EE75CFE10ABA2 /* ProviderPromptSuggestion */; };
+		A4B5BF362DDA0FCD126585F1 /* PluginConversationNew in Frameworks */ = {isa = PBXBuildFile; productRef = 29961E2C16DBF02488D681DD /* PluginConversationNew */; };
+		AB0D58402C05538C9F6AE5E3 /* ProviderPromptSuggestionExecutor in Frameworks */ = {isa = PBXBuildFile; productRef = 901AF9256E6F5FD522807E22 /* ProviderPromptSuggestionExecutor */; };
+		AC782057C65EE4F4EE1660D8 /* PluginConversationMode in Frameworks */ = {isa = PBXBuildFile; productRef = 174B8EFA32C0C2D10C42907C /* PluginConversationMode */; };
+		B4104AC809F58DCF497261C3 /* PluginSkill in Frameworks */ = {isa = PBXBuildFile; productRef = A4A3238F06D2F6D8409B5BDD /* PluginSkill */; };
+		B8781C17926442AC41DF3B02 /* ProviderDeveloperMode in Frameworks */ = {isa = PBXBuildFile; productRef = 3082912414456216AB562A88 /* ProviderDeveloperMode */; };
+		BADD1C935C35A7DFEADEE020 /* KernelCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4DB2A2F05CA54E37A4EB4F2A /* KernelCore */; };
+		BC26B9C7D29EEF0ACF545DEC /* PluginToolActivity in Frameworks */ = {isa = PBXBuildFile; productRef = 08447B8E1017534B9E1ADC20 /* PluginToolActivity */; };
+		BC44382BE9C7A9B6B594969F /* PluginConversationTitle in Frameworks */ = {isa = PBXBuildFile; productRef = B53D0F9D608A1BFA3E5E23D2 /* PluginConversationTitle */; };
+		BF02814DED811B47E429D845 /* ProviderUninstall in Frameworks */ = {isa = PBXBuildFile; productRef = 88E40EA29B88337444E6CEF3 /* ProviderUninstall */; };
+		C070920268092A89400338B6 /* ProviderExternalFile in Frameworks */ = {isa = PBXBuildFile; productRef = 4682CF5F17981D2574389775 /* ProviderExternalFile */; };
+		C1997CA9718FC805706BE390 /* PluginThemeManager in Frameworks */ = {isa = PBXBuildFile; productRef = B07D90E08DDDBA2E976D5681 /* PluginThemeManager */; };
+		C2850C4F9257F3D2D2858ABA /* PluginLLMProviderCommandCode in Frameworks */ = {isa = PBXBuildFile; productRef = 171ED4FECEBD166EBE839993 /* PluginLLMProviderCommandCode */; };
+		C397B29F2026BDEAA56ECCB3 /* ProviderConversationInputBlock in Frameworks */ = {isa = PBXBuildFile; productRef = C695322D7A75935E5FDCF2BD /* ProviderConversationInputBlock */; };
+		C60DB2EE172C0BF780FC525C /* PluginLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = 1387DD1FE1ED95EBFA66BB68 /* PluginLLMContext */; };
+		C6EC59809FDAED0A4042D51C /* KitLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 8EE6AFB0058D611B8D17F3F3 /* KitLLM */; };
+		CF120049A47D822262B22CA0 /* ProviderMessageRendering in Frameworks */ = {isa = PBXBuildFile; productRef = 9AEA08CAA51C414E030A5F55 /* ProviderMessageRendering */; };
+		D4E495F9ADD6CAF8F79DF529 /* RootTrailingPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F175E369EF0993B0078B4F /* RootTrailingPane.swift */; };
+		D51E8B667C01AA8BF6CEE5AA /* PluginConversationSpeed in Frameworks */ = {isa = PBXBuildFile; productRef = 533FBB24B0033275F2978779 /* PluginConversationSpeed */; };
+		D719E11530E663E7EB953C35 /* WorkbenchRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 6818CD5D0D3055F34FA372AD /* WorkbenchRootView */; };
+		D74020CD7CC920A3CA7190E2 /* PluginConversationCacheHitRate in Frameworks */ = {isa = PBXBuildFile; productRef = 4B7F84D5872937BB79ACDB9F /* PluginConversationCacheHitRate */; };
+		DB4473EE1FCA6BE553FCCD47 /* ProviderRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 5D481E58626B46BCE1F409F5 /* ProviderRootView */; };
+		DC60D31ADE0C1B8CF0385F24 /* PluginConversationStats in Frameworks */ = {isa = PBXBuildFile; productRef = 46E4FA2B7F00C2F504984150 /* PluginConversationStats */; };
+		DDF56F10A594BE94E393E99A /* PluginLLMProviderZhipu in Frameworks */ = {isa = PBXBuildFile; productRef = 8882FD87E37FBE208C2AEBE5 /* PluginLLMProviderZhipu */; };
+		DFA8FB798931391624653827 /* PluginLLMProviderStepFun in Frameworks */ = {isa = PBXBuildFile; productRef = 6F4329F05B36D673982B24A4 /* PluginLLMProviderStepFun */; };
+		E49E9357C6A850DA843A3407 /* ProviderActivityBar in Frameworks */ = {isa = PBXBuildFile; productRef = 1D75BC4F4E79EA77279C59F2 /* ProviderActivityBar */; };
+		E4AD5D6785EAA957EB4B9BEC /* PluginMessageSender in Frameworks */ = {isa = PBXBuildFile; productRef = 64EC3EDF1059EAF3B3D02D19 /* PluginMessageSender */; };
+		E925B5FFC034F4B5BAA3A057 /* PluginModelSelector in Frameworks */ = {isa = PBXBuildFile; productRef = 5E059ED453894444153E59B9 /* PluginModelSelector */; };
+		E9679DA6AD03AB109128CB65 /* PluginLLMProviderLPgpt in Frameworks */ = {isa = PBXBuildFile; productRef = A625A7558C45E9C1710C3302 /* PluginLLMProviderLPgpt */; };
+		ED5DADE31397B7C1818A9851 /* ProviderCommand in Frameworks */ = {isa = PBXBuildFile; productRef = D8F09DDF083A3C6B9CB25473 /* ProviderCommand */; };
+		ED947628D522C976981C6ED4 /* PluginLLMProviderFeifeimiao in Frameworks */ = {isa = PBXBuildFile; productRef = 4EDA34BEB91156A294DAE50C /* PluginLLMProviderFeifeimiao */; };
+		F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXybbz in Frameworks */ = {isa = PBXBuildFile; productRef = 69CE4C082063560BDBFACC60 /* PluginLLMProviderXybbz */; };
+		F4D8B3B240D6FC8AB81CAECF /* PluginConversationVerbosity in Frameworks */ = {isa = PBXBuildFile; productRef = 8BC848BCAA73C2342810EDBC /* PluginConversationVerbosity */; };
+		F524671BECFF1562F0170A8B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 113D572413DBA1C03A717B12 /* Assets.xcassets */; };
+		F5B46A79ABE0432B1527DBE0 /* ProviderAgentRules in Frameworks */ = {isa = PBXBuildFile; productRef = E90945B06379D1530EF0B505 /* ProviderAgentRules */; };
+		F7E1A514612AB34ABDDCAF79 /* ProviderMessage in Frameworks */ = {isa = PBXBuildFile; productRef = 7D5C07C9DA300192E3D2468E /* ProviderMessage */; };
+		FA91B0C3A03347BAA1A039B8 /* TroveProviderAssembly.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C5219D6773955F5CB1904D /* TroveProviderAssembly.swift */; };
+		FF5492886CFD4A9CB0976830 /* PluginLLMProviderSublyx in Frameworks */ = {isa = PBXBuildFile; productRef = A1715F9E1E6306725D08AE23 /* PluginLLMProviderSublyx */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		113D572413DBA1C03A717B12 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		115927DDDA291EC31C87E0CE /* PluginChatEmptyState */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PluginChatEmptyState; path = Packages/PluginChatEmptyState; sourceTree = SOURCE_ROOT; };
+		27F175E369EF0993B0078B4F /* RootTrailingPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTrailingPane.swift; sourceTree = "<group>"; };
+		30219B7F17145E3AB78C66B1 /* ProviderLegacyData */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProviderLegacyData; path = Packages/ProviderLegacyData; sourceTree = SOURCE_ROOT; };
+		48DA925C9CB124635B794941 /* TroveChatSuggestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroveChatSuggestions.swift; sourceTree = "<group>"; };
+		52C5219D6773955F5CB1904D /* TroveProviderAssembly.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroveProviderAssembly.swift; sourceTree = "<group>"; };
+		7141B58078025B67DE78F834 /* ProviderExternalFile */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProviderExternalFile; path = Packages/ProviderExternalFile; sourceTree = SOURCE_ROOT; };
+		85AB3E897917FD2A552BCBF5 /* TroveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroveApp.swift; sourceTree = "<group>"; };
+		9126A4B35A55EADBAE4BFC56 /* PluginAliyunOSS */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PluginAliyunOSS; path = Packages/PluginAliyunOSS; sourceTree = SOURCE_ROOT; };
+		A3350FE64775148E792C1B03 /* Trove-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Trove-Info.plist"; sourceTree = "<group>"; };
+		A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroveHostManifest.swift; sourceTree = "<group>"; };
+		CCF4D807CCE3A89B3776A598 /* ProviderWebServer */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProviderWebServer; path = Packages/ProviderWebServer; sourceTree = SOURCE_ROOT; };
+		D5A0CB08ED5D36E50A6FA4D8 /* Trove.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Trove.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC23B264EA00174969FE9922 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1FACCB3340D4D55F8E998A82 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D90C1A6438F4E8A5E5A7572 /* LumiFactory in Frameworks */,
+				BADD1C935C35A7DFEADEE020 /* KernelCore in Frameworks */,
+				D719E11530E663E7EB953C35 /* WorkbenchRootView in Frameworks */,
+				C6EC59809FDAED0A4042D51C /* KitLLM in Frameworks */,
+				11598042D9A0A733CD2EB58F /* LumiUI in Frameworks */,
+				90268355C365840642D68157 /* ProviderSettingView in Frameworks */,
+				8249D23F72AA15E5564AA641 /* ProviderToolManager in Frameworks */,
+				24B68E6F41451DD3F47E42A2 /* ProviderAgentLoop in Frameworks */,
+				C397B29F2026BDEAA56ECCB3 /* ProviderConversationInputBlock in Frameworks */,
+				50F1FE0AA462B6F80A933DE0 /* ProviderLifecycleHooks in Frameworks */,
+				48DFA572D5AFC8872BE11D38 /* ProviderLLMContext in Frameworks */,
+				76753AE76FB8CC5E29BDBA53 /* ProviderLLMManager in Frameworks */,
+				F7E1A514612AB34ABDDCAF79 /* ProviderMessage in Frameworks */,
+				CF120049A47D822262B22CA0 /* ProviderMessageRendering in Frameworks */,
+				69126F3E62E1E7941153C794 /* ProviderMessageStreaming in Frameworks */,
+				AB0D58402C05538C9F6AE5E3 /* ProviderPromptSuggestionExecutor in Frameworks */,
+				E49E9357C6A850DA843A3407 /* ProviderActivityBar in Frameworks */,
+				F5B46A79ABE0432B1527DBE0 /* ProviderAgentRules in Frameworks */,
+				0634EAB110F8F53F6F1177D3 /* ProviderChatSection in Frameworks */,
+				ED5DADE31397B7C1818A9851 /* ProviderCommand in Frameworks */,
+				6B13422343EFEE633DFC65E3 /* ProviderContentView in Frameworks */,
+				41B29047BC9185345C61C79A /* ProviderConversation in Frameworks */,
+				6536C247EE80073730C321E7 /* ProviderConversationInput in Frameworks */,
+				B8781C17926442AC41DF3B02 /* ProviderDeveloperMode in Frameworks */,
+				5A68F45BD78C025C25D3C82F /* ProviderDocsView in Frameworks */,
+				6CA3FED38557BB386EB68B2A /* ProviderIdleTime in Frameworks */,
+				37B98141CA1F6B0EE1663702 /* ProviderNetwork in Frameworks */,
+				089DD7CAA224CF78E2AEA879 /* ProviderProject in Frameworks */,
+				A2D79C5A26B880E61269DBF4 /* ProviderPromptSuggestion in Frameworks */,
+				7BCC499475E98F32D9B49098 /* ProviderRailView in Frameworks */,
+				DB4473EE1FCA6BE553FCCD47 /* ProviderRootView in Frameworks */,
+				09174790A3ECB3F2C6B20C9F /* ProviderSkill in Frameworks */,
+				33A61D62D3C69E2BE76A1A8D /* ProviderStorage in Frameworks */,
+				5E09E6652E0F6E695E53B8F2 /* ProviderTheme in Frameworks */,
+				BF02814DED811B47E429D845 /* ProviderUninstall in Frameworks */,
+				13D62EB6397842DE2851785D /* PluginAbout in Frameworks */,
+				3074AD76631B76D175B5887A /* PluginConversationList in Frameworks */,
+				A4B5BF362DDA0FCD126585F1 /* PluginConversationNew in Frameworks */,
+				486921C2AB13FA48C4535177 /* PluginSettingGeneral in Frameworks */,
+				387923FEFC34D6C0FB988D04 /* PluginSettingView in Frameworks */,
+				C1997CA9718FC805706BE390 /* PluginThemeManager in Frameworks */,
+				3796B623ED24E83819155C7A /* PluginThemePack in Frameworks */,
+				43A86390DE9E93CC0E42BEDC /* PluginChatFileAttachment in Frameworks */,
+				65DF8F24D8D01C7FC2AB9026 /* PluginChatScreenshot in Frameworks */,
+				7F4BA473DBC8C8C348478CE6 /* PluginConversationBehavior in Frameworks */,
+				D74020CD7CC920A3CA7190E2 /* PluginConversationCacheHitRate in Frameworks */,
+				5D05C2576372B49C1C701EF1 /* PluginConversationElapsedTime in Frameworks */,
+				72183197AA5B251DB7CA8856 /* PluginConversationExport in Frameworks */,
+				98A68A204714181B77D91DD7 /* PluginConversationFork in Frameworks */,
+				24B883CA51A7D18DB14D9F45 /* PluginConversationInput in Frameworks */,
+				AC782057C65EE4F4EE1660D8 /* PluginConversationMode in Frameworks */,
+				D51E8B667C01AA8BF6CEE5AA /* PluginConversationSpeed in Frameworks */,
+				03CF5D4A04D18D889F4E1FD7 /* PluginConversationState in Frameworks */,
+				DC60D31ADE0C1B8CF0385F24 /* PluginConversationStats in Frameworks */,
+				BC44382BE9C7A9B6B594969F /* PluginConversationTitle in Frameworks */,
+				86719E5A20A018479144DF5F /* PluginConversationTokenUsage in Frameworks */,
+				F4D8B3B240D6FC8AB81CAECF /* PluginConversationVerbosity in Frameworks */,
+				C60DB2EE172C0BF780FC525C /* PluginLLMContext in Frameworks */,
+				063CC5FF05E2CB4B19F3BA57 /* PluginLLMProviderOpenAI in Frameworks */,
+				2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderSettings in Frameworks */,
+				13BBFC547B88EB015EDD5F78 /* PluginMessageListStandard in Frameworks */,
+				8B86832091F88F0C32A909BD /* PluginMessageRenderer in Frameworks */,
+				E4AD5D6785EAA957EB4B9BEC /* PluginMessageSender in Frameworks */,
+				E925B5FFC034F4B5BAA3A057 /* PluginModelSelector in Frameworks */,
+				B4104AC809F58DCF497261C3 /* PluginSkill in Frameworks */,
+				BC26B9C7D29EEF0ACF545DEC /* PluginToolActivity in Frameworks */,
+				1D2D0CD4D4E6194B94E1D301 /* PluginLLMProviderAiRouter in Frameworks */,
+				163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAliyun in Frameworks */,
+				5EA7D731A49AA23607CABA69 /* PluginLLMProviderAnthropic in Frameworks */,
+				C2850C4F9257F3D2D2858ABA /* PluginLLMProviderCommandCode in Frameworks */,
+				845DECBF4CA33015AC6C1E5F /* PluginLLMProviderDeepSeek in Frameworks */,
+				ED947628D522C976981C6ED4 /* PluginLLMProviderFeifeimiao in Frameworks */,
+				92E1C51351113DD6284B009B /* PluginLLMProviderFlyMux in Frameworks */,
+				60F4B25826D1D66B14B96F1D /* PluginLLMProviderHappyCode in Frameworks */,
+				7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHyperAPI in Frameworks */,
+				9385D8AD59E3487EA69230ED /* PluginLLMProviderKimiCode in Frameworks */,
+				E9679DA6AD03AB109128CB65 /* PluginLLMProviderLPgpt in Frameworks */,
+				4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderMegaLLM in Frameworks */,
+				4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMiniMax in Frameworks */,
+				2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderOpenCode in Frameworks */,
+				3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenRouter in Frameworks */,
+				DFA8FB798931391624653827 /* PluginLLMProviderStepFun in Frameworks */,
+				FF5492886CFD4A9CB0976830 /* PluginLLMProviderSublyx in Frameworks */,
+				55D2D6D6E6A353F16E8E660E /* PluginLLMProviderTencent in Frameworks */,
+				62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderXiaomi in Frameworks */,
+				F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXybbz in Frameworks */,
+				DDF56F10A594BE94E393E99A /* PluginLLMProviderZhipu in Frameworks */,
+				511BBAE48E052352CE0666BC /* LumiThemePack in Frameworks */,
+				365DD03CD215632148A6CC77 /* PluginAliyunOSS in Frameworks */,
+				0641A4F3C91851C215F37E08 /* PluginChatEmptyState in Frameworks */,
+				C070920268092A89400338B6 /* ProviderExternalFile in Frameworks */,
+				116B193623AF19F280A321BD /* ProviderLegacyData in Frameworks */,
+				4F0054B43F7F76A85C273100 /* ProviderWebServer in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3734B4C415AB14230DA007D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D5A0CB08ED5D36E50A6FA4D8 /* Trove.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		548C8F57D36AFAE3B0D655DA /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				9126A4B35A55EADBAE4BFC56 /* PluginAliyunOSS */,
+				115927DDDA291EC31C87E0CE /* PluginChatEmptyState */,
+				7141B58078025B67DE78F834 /* ProviderExternalFile */,
+				30219B7F17145E3AB78C66B1 /* ProviderLegacyData */,
+				CCF4D807CCE3A89B3776A598 /* ProviderWebServer */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		60C20CE10319144D7277476E = {
+			isa = PBXGroup;
+			children = (
+				548C8F57D36AFAE3B0D655DA /* Packages */,
+				9C19DDE7A8A13315E7DFC028 /* TroveApp */,
+				3734B4C415AB14230DA007D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C19DDE7A8A13315E7DFC028 /* TroveApp */ = {
+			isa = PBXGroup;
+			children = (
+				FC23B264EA00174969FE9922 /* App.entitlements */,
+				113D572413DBA1C03A717B12 /* Assets.xcassets */,
+				27F175E369EF0993B0078B4F /* RootTrailingPane.swift */,
+				A3350FE64775148E792C1B03 /* Trove-Info.plist */,
+				85AB3E897917FD2A552BCBF5 /* TroveApp.swift */,
+				48DA925C9CB124635B794941 /* TroveChatSuggestions.swift */,
+				A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */,
+				52C5219D6773955F5CB1904D /* TroveProviderAssembly.swift */,
+			);
+			path = TroveApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F5659B0B96FE667AECCBC02 /* Trove */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85F82882283F2C3018AB9C61 /* Build configuration list for PBXNativeTarget "Trove" */;
+			buildPhases = (
+				6E1E24B98DFEEB3956C11E27 /* Sources */,
+				5481830B3A979CA7DE5FA445 /* Resources */,
+				1FACCB3340D4D55F8E998A82 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Trove;
+			packageProductDependencies = (
+				CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */,
+				4DB2A2F05CA54E37A4EB4F2A /* KernelCore */,
+				6818CD5D0D3055F34FA372AD /* WorkbenchRootView */,
+				8EE6AFB0058D611B8D17F3F3 /* KitLLM */,
+				B41EE7013872B5D4955EA456 /* LumiUI */,
+				B5D809E351AA51799112CAC7 /* ProviderSettingView */,
+				DD48351F0AC7932219C85239 /* ProviderToolManager */,
+				2CCB7158F307DB3132FF26A6 /* ProviderAgentLoop */,
+				C695322D7A75935E5FDCF2BD /* ProviderConversationInputBlock */,
+				55D6ECCD3D8952A36F08E848 /* ProviderLifecycleHooks */,
+				B16CC37749C0710EB123967C /* ProviderLLMContext */,
+				04CE8693CE21439078190D83 /* ProviderLLMManager */,
+				7D5C07C9DA300192E3D2468E /* ProviderMessage */,
+				9AEA08CAA51C414E030A5F55 /* ProviderMessageRendering */,
+				91FA2339D2849C2CC89CCEA4 /* ProviderMessageStreaming */,
+				901AF9256E6F5FD522807E22 /* ProviderPromptSuggestionExecutor */,
+				1D75BC4F4E79EA77279C59F2 /* ProviderActivityBar */,
+				E90945B06379D1530EF0B505 /* ProviderAgentRules */,
+				12BD16171C42EC30E76974A2 /* ProviderChatSection */,
+				D8F09DDF083A3C6B9CB25473 /* ProviderCommand */,
+				2FFD4E38E8834A5503D7A960 /* ProviderContentView */,
+				8F3AFB889CB030E1F536C1EA /* ProviderConversation */,
+				4011C04A4F712B0971E0AEEC /* ProviderConversationInput */,
+				3082912414456216AB562A88 /* ProviderDeveloperMode */,
+				C83E13E62A37884578FF16CB /* ProviderDocsView */,
+				8C28CE0A397DA6AC210988CC /* ProviderIdleTime */,
+				5D8E805F60D25DE22530F336 /* ProviderNetwork */,
+				27C7A87CF90D439C471156A1 /* ProviderProject */,
+				8C0DD80D484EE75CFE10ABA2 /* ProviderPromptSuggestion */,
+				D64FA992C76D5F9527843448 /* ProviderRailView */,
+				5D481E58626B46BCE1F409F5 /* ProviderRootView */,
+				CBECA986C844414950AD3C9F /* ProviderSkill */,
+				3E1D766956618A82550303D2 /* ProviderStorage */,
+				6D5CE5D9D59BAB364AF8C92E /* ProviderTheme */,
+				88E40EA29B88337444E6CEF3 /* ProviderUninstall */,
+				9FB775A7AE5E486CC3A6CD7B /* PluginAbout */,
+				F03D3499E4EBCF90A1921D93 /* PluginConversationList */,
+				29961E2C16DBF02488D681DD /* PluginConversationNew */,
+				1524A12F522306BCC27839D4 /* PluginSettingGeneral */,
+				D5A1955BD4259D68300D3C22 /* PluginSettingView */,
+				B07D90E08DDDBA2E976D5681 /* PluginThemeManager */,
+				A92A9F721B5BFFFAE38C2CA6 /* PluginThemePack */,
+				053E4907441D26C1A70C1159 /* PluginChatFileAttachment */,
+				A5EE0B57C5C7014563C9063C /* PluginChatScreenshot */,
+				A929E8F9B7CA9DE149B9C468 /* PluginConversationBehavior */,
+				4B7F84D5872937BB79ACDB9F /* PluginConversationCacheHitRate */,
+				07AC44E09738EAB2885A5462 /* PluginConversationElapsedTime */,
+				68F524D34FFF0883A03B6E26 /* PluginConversationExport */,
+				5D9441299315DE3358A207B8 /* PluginConversationFork */,
+				209D2BC0F374B12B00CAAB7B /* PluginConversationInput */,
+				174B8EFA32C0C2D10C42907C /* PluginConversationMode */,
+				533FBB24B0033275F2978779 /* PluginConversationSpeed */,
+				00C6411BE8EAC4E8CBA5C299 /* PluginConversationState */,
+				46E4FA2B7F00C2F504984150 /* PluginConversationStats */,
+				B53D0F9D608A1BFA3E5E23D2 /* PluginConversationTitle */,
+				89148045077A45D9ED57675A /* PluginConversationTokenUsage */,
+				8BC848BCAA73C2342810EDBC /* PluginConversationVerbosity */,
+				1387DD1FE1ED95EBFA66BB68 /* PluginLLMContext */,
+				C4AD3AF5CBCB980CC76F9FDF /* PluginLLMProviderOpenAI */,
+				13DE9B42CBD617397760B0CC /* PluginLLMProviderSettings */,
+				93122462BC876ED12F42D9B4 /* PluginMessageListStandard */,
+				66AC8289EBA7463FB0B469C2 /* PluginMessageRenderer */,
+				64EC3EDF1059EAF3B3D02D19 /* PluginMessageSender */,
+				5E059ED453894444153E59B9 /* PluginModelSelector */,
+				A4A3238F06D2F6D8409B5BDD /* PluginSkill */,
+				08447B8E1017534B9E1ADC20 /* PluginToolActivity */,
+				93A89BC7884686B3D42C01B7 /* PluginLLMProviderAiRouter */,
+				9DFDF51210EAEE415783B3A9 /* PluginLLMProviderAliyun */,
+				12D345379BCA18890094E22A /* PluginLLMProviderAnthropic */,
+				171ED4FECEBD166EBE839993 /* PluginLLMProviderCommandCode */,
+				257D334F803A002DC0886E59 /* PluginLLMProviderDeepSeek */,
+				4EDA34BEB91156A294DAE50C /* PluginLLMProviderFeifeimiao */,
+				256E86EF9BF58AC257C6F42F /* PluginLLMProviderFlyMux */,
+				654F8095FCE4693B8C9AA392 /* PluginLLMProviderHappyCode */,
+				D593AF06C20062FDE607B078 /* PluginLLMProviderHyperAPI */,
+				6B11D232EC655241D33D448D /* PluginLLMProviderKimiCode */,
+				A625A7558C45E9C1710C3302 /* PluginLLMProviderLPgpt */,
+				83F9300EAF51F2C6A23292D6 /* PluginLLMProviderMegaLLM */,
+				984BB15ABCD74B605AC0F0A9 /* PluginLLMProviderMiniMax */,
+				589F0CF57F6790638C4BBC41 /* PluginLLMProviderOpenCode */,
+				70E2098E16B1BCA9098AED4F /* PluginLLMProviderOpenRouter */,
+				6F4329F05B36D673982B24A4 /* PluginLLMProviderStepFun */,
+				A1715F9E1E6306725D08AE23 /* PluginLLMProviderSublyx */,
+				A5C5F3FE4C6D228A11A80DE6 /* PluginLLMProviderTencent */,
+				15EE74BC326ADC860A80DB60 /* PluginLLMProviderXiaomi */,
+				69CE4C082063560BDBFACC60 /* PluginLLMProviderXybbz */,
+				8882FD87E37FBE208C2AEBE5 /* PluginLLMProviderZhipu */,
+				E8D57DFAA6F1AB170D5E2B86 /* LumiThemePack */,
+				44608546DACFBDB5B319B8EA /* PluginAliyunOSS */,
+				1CB19DAE45416746529C2A3C /* PluginChatEmptyState */,
+				4682CF5F17981D2574389775 /* ProviderExternalFile */,
+				6500138886800F3E9608B716 /* ProviderLegacyData */,
+				5B1B4241448FAC1159AE50D0 /* ProviderWebServer */,
+			);
+			productName = Trove;
+			productReference = D5A0CB08ED5D36E50A6FA4D8 /* Trove.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C156DD33915B495E65031E46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2F5659B0B96FE667AECCBC02 = {
+						DevelopmentTeam = Y6HZ9JJYV6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1692A3DE44C4E62183432E2E /* Build configuration list for PBXProject "Trove" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 60C20CE10319144D7277476E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */,
+				6CD8107849BFCE53C9B3942C /* XCRemoteSwiftPackageReference "LumiFactory" */,
+				6EEAE0B8E8DB042368797E88 /* XCRemoteSwiftPackageReference "LumiKernel" */,
+				058B3307DFBDF230D37DA315 /* XCRemoteSwiftPackageReference "LumiKitAgentTool" */,
+				C445B5FFA55D06067E6C3CF7 /* XCRemoteSwiftPackageReference "LumiKitDownload" */,
+				5126201BCF43B9AA93C111BF /* XCRemoteSwiftPackageReference "LumiKitKeychain" */,
+				2546FD94C9360663CAA550DE /* XCRemoteSwiftPackageReference "LumiKitLLM" */,
+				913DEA0748C255681022A472 /* XCRemoteSwiftPackageReference "LumiKitMarkdown" */,
+				28D84CBD134FC02FF8461A5A /* XCRemoteSwiftPackageReference "LumiKitMessageList" */,
+				5EB6A748FD07FEF939ACB691 /* XCRemoteSwiftPackageReference "LumiLocalization" */,
+				C0BA744E2037706DAC07C7DF /* XCRemoteSwiftPackageReference "LumiLogging" */,
+				B825577BF0CB89D81482739F /* XCRemoteSwiftPackageReference "LumiPluginAbout" */,
+				87A347CEB424B7E49EC5A899 /* XCRemoteSwiftPackageReference "LumiPluginConversationList" */,
+				036BD9DB836A64AD50AA762D /* XCRemoteSwiftPackageReference "LumiPluginConversationNew" */,
+				7CE5D18C256E60A4B39EBAAB /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAiRouter" */,
+				E13230A7D5611B463413C80C /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAliyun" */,
+				E68D5F6E7BBCBEF27A27332B /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAnthropic" */,
+				BCF39A925E2B863B5064980A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderCommandCode" */,
+				EA1BA6A78CF09FCCCD76A5C2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderDeepSeek" */,
+				D47F33781688AB236AA4D5B3 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFeifeimiao" */,
+				80F874577019BCCB877D7BFA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFlyMux" */,
+				C3F4603B6865D040D4295E72 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHappyCode" */,
+				FE10DEE11E1630518080CD1A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHyperAPI" */,
+				4B00322E933802B0E874D3D0 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderKimiCode" */,
+				AD7AF57D49B612C99B0864F2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderLPgpt" */,
+				30EFD81C5DF683BAAA843117 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMegaLLM" */,
+				33E9C86D0B3B466D34B317D8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMiniMax" */,
+				6213FE89B14521AB750EA2CA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenCode" */,
+				163B960F3F39A9896FF7282F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenRouter" */,
+				1466AD74521AD30CE76DA48F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderStepFun" */,
+				C9BCB4008D4568326784E48D /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderSublyx" */,
+				5B8DDCE21A37B7E08334C688 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderTencent" */,
+				655FE7720737B411C4E52CF8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXiaomi" */,
+				D1E59F12312080D64ECC1FB6 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXybbz" */,
+				1C33D64EDEEB6719D32C5501 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderZhipu" */,
+				3153FF713E865B490C17A2C3 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */,
+				EB91886DF73280CF170B6626 /* XCRemoteSwiftPackageReference "LumiPluginSettingGeneral" */,
+				420ECB1772DA4E2DDE25B8DA /* XCRemoteSwiftPackageReference "LumiPluginSettingView" */,
+				3ECD393EF3B5916929B408FA /* XCRemoteSwiftPackageReference "LumiPluginThemeManager" */,
+				7728117A6E47B2F3BC6C4263 /* XCRemoteSwiftPackageReference "LumiPluginThemePack" */,
+				1EA2C39AC2E572707639E855 /* XCRemoteSwiftPackageReference "LumiProviderAgentLoop" */,
+				DE007A561F25DED742E21B5F /* XCRemoteSwiftPackageReference "LumiProviderConversationInputBlock" */,
+				810F10C525739F118158F10D /* XCRemoteSwiftPackageReference "LumiProviderLLMContext" */,
+				79BA4941100C4616C280A952 /* XCRemoteSwiftPackageReference "LumiProviderLLMManager" */,
+				3B5692256B1228D3C18374AE /* XCRemoteSwiftPackageReference "LumiProviderLifecycleHooks" */,
+				ADD671574BF346B2FA57C62B /* XCRemoteSwiftPackageReference "LumiProviderMessage" */,
+				3093B1F65D357ACC906B9A1D /* XCRemoteSwiftPackageReference "LumiProviderMessageRendering" */,
+				3E21511375621C1044A4B1AD /* XCRemoteSwiftPackageReference "LumiProviderMessageStreaming" */,
+				2AF00D3ACF441E6A03465C71 /* XCRemoteSwiftPackageReference "LumiProviderPromptSuggestionExecutor" */,
+				CC4EF641091147CC2E17E565 /* XCRemoteSwiftPackageReference "LumiProviderToolManager" */,
+				ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */,
+				F1FB41718F91798CB007A7AB /* XCRemoteSwiftPackageReference "LumiSettings" */,
+				AD0D3E08FC9EFFE18C78DF45 /* XCRemoteSwiftPackageReference "LumiThemePack" */,
+				EDD2071F50B40A950944D0EC /* XCRemoteSwiftPackageReference "LumiUI" */,
+				A1397A6B09DFA54BCD62F268 /* XCLocalSwiftPackageReference "Packages/PluginAliyunOSS" */,
+				E0E68EED0D058B431E0535C8 /* XCLocalSwiftPackageReference "Packages/PluginChatEmptyState" */,
+				C7529F07F5E0D1F65E3FE29D /* XCLocalSwiftPackageReference "Packages/ProviderExternalFile" */,
+				73EB80072C937C2316802405 /* XCLocalSwiftPackageReference "Packages/ProviderLegacyData" */,
+				E25950DEB36CB17F39968F34 /* XCLocalSwiftPackageReference "Packages/ProviderWebServer" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3734B4C415AB14230DA007D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F5659B0B96FE667AECCBC02 /* Trove */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5481830B3A979CA7DE5FA445 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F524671BECFF1562F0170A8B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E1E24B98DFEEB3956C11E27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4E495F9ADD6CAF8F79DF529 /* RootTrailingPane.swift in Sources */,
+				80FBAA4626309627A9A05042 /* TroveApp.swift in Sources */,
+				8AAE43469E777714F5B5A622 /* TroveChatSuggestions.swift in Sources */,
+				9737C2CB94698F6076EDA930 /* TroveHostManifest.swift in Sources */,
+				FA91B0C3A03347BAA1A039B8 /* TroveProviderAssembly.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		387EC1D73E976D6E8973E84F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Y6HZ9JJYV6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		858B9190D1F40972BA9D6044 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Y6HZ9JJYV6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		876E19DDA2208E397B4B28FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TroveApp/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TroveApp/Trove-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coffic.trove;
+				PRODUCT_NAME = Trove;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		B72C030DACDBF2A822C3BEF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TroveApp/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TroveApp/Trove-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coffic.trove;
+				PRODUCT_NAME = Trove;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1692A3DE44C4E62183432E2E /* Build configuration list for PBXProject "Trove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				858B9190D1F40972BA9D6044 /* Debug */,
+				387EC1D73E976D6E8973E84F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		85F82882283F2C3018AB9C61 /* Build configuration list for PBXNativeTarget "Trove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B72C030DACDBF2A822C3BEF6 /* Debug */,
+				876E19DDA2208E397B4B28FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		73EB80072C937C2316802405 /* XCLocalSwiftPackageReference "Packages/ProviderLegacyData" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ProviderLegacyData;
+		};
+		A1397A6B09DFA54BCD62F268 /* XCLocalSwiftPackageReference "Packages/PluginAliyunOSS" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PluginAliyunOSS;
+		};
+		C7529F07F5E0D1F65E3FE29D /* XCLocalSwiftPackageReference "Packages/ProviderExternalFile" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ProviderExternalFile;
+		};
+		E0E68EED0D058B431E0535C8 /* XCLocalSwiftPackageReference "Packages/PluginChatEmptyState" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PluginChatEmptyState;
+		};
+		E25950DEB36CB17F39968F34 /* XCLocalSwiftPackageReference "Packages/ProviderWebServer" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ProviderWebServer;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		036BD9DB836A64AD50AA762D /* XCRemoteSwiftPackageReference "LumiPluginConversationNew" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginConversationNew.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.1;
+			};
+		};
+		058B3307DFBDF230D37DA315 /* XCRemoteSwiftPackageReference "LumiKitAgentTool" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitAgentTool.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.7;
+			};
+		};
+		1466AD74521AD30CE76DA48F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderStepFun" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderStepFun.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		163B960F3F39A9896FF7282F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenRouter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenRouter.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		1C33D64EDEEB6719D32C5501 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderZhipu" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderZhipu.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		1EA2C39AC2E572707639E855 /* XCRemoteSwiftPackageReference "LumiProviderAgentLoop" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderAgentLoop.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.1;
+			};
+		};
+		2546FD94C9360663CAA550DE /* XCRemoteSwiftPackageReference "LumiKitLLM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitLLM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.1;
+			};
+		};
+		27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiChat.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.4.2;
+			};
+		};
+		28D84CBD134FC02FF8461A5A /* XCRemoteSwiftPackageReference "LumiKitMessageList" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitMessageList.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.1;
+			};
+		};
+		2AF00D3ACF441E6A03465C71 /* XCRemoteSwiftPackageReference "LumiProviderPromptSuggestionExecutor" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderPromptSuggestionExecutor.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.1;
+			};
+		};
+		3093B1F65D357ACC906B9A1D /* XCRemoteSwiftPackageReference "LumiProviderMessageRendering" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderMessageRendering.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		30EFD81C5DF683BAAA843117 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMegaLLM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderMegaLLM.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		3153FF713E865B490C17A2C3 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginRootView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.3.5;
+			};
+		};
+		33E9C86D0B3B466D34B317D8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMiniMax" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderMiniMax.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.1;
+			};
+		};
+		3B5692256B1228D3C18374AE /* XCRemoteSwiftPackageReference "LumiProviderLifecycleHooks" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		3E21511375621C1044A4B1AD /* XCRemoteSwiftPackageReference "LumiProviderMessageStreaming" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		3ECD393EF3B5916929B408FA /* XCRemoteSwiftPackageReference "LumiPluginThemeManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginThemeManager.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.5;
+			};
+		};
+		420ECB1772DA4E2DDE25B8DA /* XCRemoteSwiftPackageReference "LumiPluginSettingView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginSettingView.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.7;
+			};
+		};
+		4B00322E933802B0E874D3D0 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderKimiCode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderKimiCode.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		5126201BCF43B9AA93C111BF /* XCRemoteSwiftPackageReference "LumiKitKeychain" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitKeychain.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.2;
+			};
+		};
+		5B8DDCE21A37B7E08334C688 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderTencent" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderTencent.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		5EB6A748FD07FEF939ACB691 /* XCRemoteSwiftPackageReference "LumiLocalization" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiLocalization.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.4;
+			};
+		};
+		6213FE89B14521AB750EA2CA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenCode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderOpenCode.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		655FE7720737B411C4E52CF8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXiaomi" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderXiaomi.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		6CD8107849BFCE53C9B3942C /* XCRemoteSwiftPackageReference "LumiFactory" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiFactory.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.10;
+			};
+		};
+		6EEAE0B8E8DB042368797E88 /* XCRemoteSwiftPackageReference "LumiKernel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKernel.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.3;
+			};
+		};
+		7728117A6E47B2F3BC6C4263 /* XCRemoteSwiftPackageReference "LumiPluginThemePack" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginThemePack.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.5;
+			};
+		};
+		79BA4941100C4616C280A952 /* XCRemoteSwiftPackageReference "LumiProviderLLMManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderLLMManager.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		7CE5D18C256E60A4B39EBAAB /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAiRouter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderAiRouter.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		80F874577019BCCB877D7BFA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFlyMux" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderFlyMux.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		810F10C525739F118158F10D /* XCRemoteSwiftPackageReference "LumiProviderLLMContext" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderLLMContext.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		87A347CEB424B7E49EC5A899 /* XCRemoteSwiftPackageReference "LumiPluginConversationList" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginConversationList.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.2;
+			};
+		};
+		913DEA0748C255681022A472 /* XCRemoteSwiftPackageReference "LumiKitMarkdown" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitMarkdown.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.2;
+			};
+		};
+		AD0D3E08FC9EFFE18C78DF45 /* XCRemoteSwiftPackageReference "LumiThemePack" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiThemePack.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.1;
+			};
+		};
+		AD7AF57D49B612C99B0864F2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderLPgpt" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderLPgpt.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		ADD671574BF346B2FA57C62B /* XCRemoteSwiftPackageReference "LumiProviderMessage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderMessage.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.2;
+			};
+		};
+		B825577BF0CB89D81482739F /* XCRemoteSwiftPackageReference "LumiPluginAbout" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginAbout.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.1.2;
+			};
+		};
+		BCF39A925E2B863B5064980A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderCommandCode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderCommandCode.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		C0BA744E2037706DAC07C7DF /* XCRemoteSwiftPackageReference "LumiLogging" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiLogging.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.4;
+			};
+		};
+		C3F4603B6865D040D4295E72 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHappyCode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderHappyCode.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		C445B5FFA55D06067E6C3CF7 /* XCRemoteSwiftPackageReference "LumiKitDownload" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiKitDownload.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		C9BCB4008D4568326784E48D /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderSublyx" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderSublyx.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		CC4EF641091147CC2E17E565 /* XCRemoteSwiftPackageReference "LumiProviderToolManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderToolManager.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.5;
+			};
+		};
+		D1E59F12312080D64ECC1FB6 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXybbz" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderXybbz.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		D47F33781688AB236AA4D5B3 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFeifeimiao" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderFeifeimiao.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		DE007A561F25DED742E21B5F /* XCRemoteSwiftPackageReference "LumiProviderConversationInputBlock" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		E13230A7D5611B463413C80C /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAliyun" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderAliyun.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		E68D5F6E7BBCBEF27A27332B /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAnthropic" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderAnthropic.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		EA1BA6A78CF09FCCCD76A5C2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderDeepSeek" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderDeepSeek.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		EB91886DF73280CF170B6626 /* XCRemoteSwiftPackageReference "LumiPluginSettingGeneral" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginSettingGeneral.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.4.1;
+			};
+		};
+		ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiProviders.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.28.4;
+			};
+		};
+		EDD2071F50B40A950944D0EC /* XCRemoteSwiftPackageReference "LumiUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.19.4;
+			};
+		};
+		F1FB41718F91798CB007A7AB /* XCRemoteSwiftPackageReference "LumiSettings" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiSettings.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.3;
+			};
+		};
+		FE10DEE11E1630518080CD1A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHyperAPI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lumi-softworks/LumiPluginLLMProviderHyperAPI.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00C6411BE8EAC4E8CBA5C299 /* PluginConversationState */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationState;
+		};
+		04CE8693CE21439078190D83 /* ProviderLLMManager */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 79BA4941100C4616C280A952 /* XCRemoteSwiftPackageReference "LumiProviderLLMManager" */;
+			productName = ProviderLLMManager;
+		};
+		053E4907441D26C1A70C1159 /* PluginChatFileAttachment */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginChatFileAttachment;
+		};
+		07AC44E09738EAB2885A5462 /* PluginConversationElapsedTime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationElapsedTime;
+		};
+		08447B8E1017534B9E1ADC20 /* PluginToolActivity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginToolActivity;
+		};
+		12BD16171C42EC30E76974A2 /* ProviderChatSection */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderChatSection;
+		};
+		12D345379BCA18890094E22A /* PluginLLMProviderAnthropic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E68D5F6E7BBCBEF27A27332B /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAnthropic" */;
+			productName = PluginLLMProviderAnthropic;
+		};
+		1387DD1FE1ED95EBFA66BB68 /* PluginLLMContext */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginLLMContext;
+		};
+		13DE9B42CBD617397760B0CC /* PluginLLMProviderSettings */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginLLMProviderSettings;
+		};
+		1524A12F522306BCC27839D4 /* PluginSettingGeneral */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EB91886DF73280CF170B6626 /* XCRemoteSwiftPackageReference "LumiPluginSettingGeneral" */;
+			productName = PluginSettingGeneral;
+		};
+		15EE74BC326ADC860A80DB60 /* PluginLLMProviderXiaomi */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655FE7720737B411C4E52CF8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXiaomi" */;
+			productName = PluginLLMProviderXiaomi;
+		};
+		171ED4FECEBD166EBE839993 /* PluginLLMProviderCommandCode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BCF39A925E2B863B5064980A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderCommandCode" */;
+			productName = PluginLLMProviderCommandCode;
+		};
+		174B8EFA32C0C2D10C42907C /* PluginConversationMode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationMode;
+		};
+		1CB19DAE45416746529C2A3C /* PluginChatEmptyState */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PluginChatEmptyState;
+		};
+		1D75BC4F4E79EA77279C59F2 /* ProviderActivityBar */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderActivityBar;
+		};
+		209D2BC0F374B12B00CAAB7B /* PluginConversationInput */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationInput;
+		};
+		256E86EF9BF58AC257C6F42F /* PluginLLMProviderFlyMux */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 80F874577019BCCB877D7BFA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFlyMux" */;
+			productName = PluginLLMProviderFlyMux;
+		};
+		257D334F803A002DC0886E59 /* PluginLLMProviderDeepSeek */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA1BA6A78CF09FCCCD76A5C2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderDeepSeek" */;
+			productName = PluginLLMProviderDeepSeek;
+		};
+		27C7A87CF90D439C471156A1 /* ProviderProject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderProject;
+		};
+		29961E2C16DBF02488D681DD /* PluginConversationNew */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 036BD9DB836A64AD50AA762D /* XCRemoteSwiftPackageReference "LumiPluginConversationNew" */;
+			productName = PluginConversationNew;
+		};
+		2CCB7158F307DB3132FF26A6 /* ProviderAgentLoop */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1EA2C39AC2E572707639E855 /* XCRemoteSwiftPackageReference "LumiProviderAgentLoop" */;
+			productName = ProviderAgentLoop;
+		};
+		2FFD4E38E8834A5503D7A960 /* ProviderContentView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderContentView;
+		};
+		3082912414456216AB562A88 /* ProviderDeveloperMode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderDeveloperMode;
+		};
+		3E1D766956618A82550303D2 /* ProviderStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderStorage;
+		};
+		4011C04A4F712B0971E0AEEC /* ProviderConversationInput */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderConversationInput;
+		};
+		44608546DACFBDB5B319B8EA /* PluginAliyunOSS */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PluginAliyunOSS;
+		};
+		4682CF5F17981D2574389775 /* ProviderExternalFile */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProviderExternalFile;
+		};
+		46E4FA2B7F00C2F504984150 /* PluginConversationStats */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationStats;
+		};
+		4B7F84D5872937BB79ACDB9F /* PluginConversationCacheHitRate */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationCacheHitRate;
+		};
+		4DB2A2F05CA54E37A4EB4F2A /* KernelCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6EEAE0B8E8DB042368797E88 /* XCRemoteSwiftPackageReference "LumiKernel" */;
+			productName = KernelCore;
+		};
+		4EDA34BEB91156A294DAE50C /* PluginLLMProviderFeifeimiao */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D47F33781688AB236AA4D5B3 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderFeifeimiao" */;
+			productName = PluginLLMProviderFeifeimiao;
+		};
+		533FBB24B0033275F2978779 /* PluginConversationSpeed */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationSpeed;
+		};
+		55D6ECCD3D8952A36F08E848 /* ProviderLifecycleHooks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3B5692256B1228D3C18374AE /* XCRemoteSwiftPackageReference "LumiProviderLifecycleHooks" */;
+			productName = ProviderLifecycleHooks;
+		};
+		589F0CF57F6790638C4BBC41 /* PluginLLMProviderOpenCode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6213FE89B14521AB750EA2CA /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenCode" */;
+			productName = PluginLLMProviderOpenCode;
+		};
+		5B1B4241448FAC1159AE50D0 /* ProviderWebServer */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProviderWebServer;
+		};
+		5D481E58626B46BCE1F409F5 /* ProviderRootView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderRootView;
+		};
+		5D8E805F60D25DE22530F336 /* ProviderNetwork */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderNetwork;
+		};
+		5D9441299315DE3358A207B8 /* PluginConversationFork */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationFork;
+		};
+		5E059ED453894444153E59B9 /* PluginModelSelector */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginModelSelector;
+		};
+		64EC3EDF1059EAF3B3D02D19 /* PluginMessageSender */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginMessageSender;
+		};
+		6500138886800F3E9608B716 /* ProviderLegacyData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProviderLegacyData;
+		};
+		654F8095FCE4693B8C9AA392 /* PluginLLMProviderHappyCode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C3F4603B6865D040D4295E72 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHappyCode" */;
+			productName = PluginLLMProviderHappyCode;
+		};
+		66AC8289EBA7463FB0B469C2 /* PluginMessageRenderer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginMessageRenderer;
+		};
+		6818CD5D0D3055F34FA372AD /* WorkbenchRootView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3153FF713E865B490C17A2C3 /* XCRemoteSwiftPackageReference "LumiPluginRootView" */;
+			productName = WorkbenchRootView;
+		};
+		68F524D34FFF0883A03B6E26 /* PluginConversationExport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationExport;
+		};
+		69CE4C082063560BDBFACC60 /* PluginLLMProviderXybbz */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D1E59F12312080D64ECC1FB6 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderXybbz" */;
+			productName = PluginLLMProviderXybbz;
+		};
+		6B11D232EC655241D33D448D /* PluginLLMProviderKimiCode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4B00322E933802B0E874D3D0 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderKimiCode" */;
+			productName = PluginLLMProviderKimiCode;
+		};
+		6D5CE5D9D59BAB364AF8C92E /* ProviderTheme */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderTheme;
+		};
+		6F4329F05B36D673982B24A4 /* PluginLLMProviderStepFun */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1466AD74521AD30CE76DA48F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderStepFun" */;
+			productName = PluginLLMProviderStepFun;
+		};
+		70E2098E16B1BCA9098AED4F /* PluginLLMProviderOpenRouter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 163B960F3F39A9896FF7282F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenRouter" */;
+			productName = PluginLLMProviderOpenRouter;
+		};
+		7D5C07C9DA300192E3D2468E /* ProviderMessage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ADD671574BF346B2FA57C62B /* XCRemoteSwiftPackageReference "LumiProviderMessage" */;
+			productName = ProviderMessage;
+		};
+		83F9300EAF51F2C6A23292D6 /* PluginLLMProviderMegaLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 30EFD81C5DF683BAAA843117 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMegaLLM" */;
+			productName = PluginLLMProviderMegaLLM;
+		};
+		8882FD87E37FBE208C2AEBE5 /* PluginLLMProviderZhipu */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C33D64EDEEB6719D32C5501 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderZhipu" */;
+			productName = PluginLLMProviderZhipu;
+		};
+		88E40EA29B88337444E6CEF3 /* ProviderUninstall */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderUninstall;
+		};
+		89148045077A45D9ED57675A /* PluginConversationTokenUsage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationTokenUsage;
+		};
+		8BC848BCAA73C2342810EDBC /* PluginConversationVerbosity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationVerbosity;
+		};
+		8C0DD80D484EE75CFE10ABA2 /* ProviderPromptSuggestion */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderPromptSuggestion;
+		};
+		8C28CE0A397DA6AC210988CC /* ProviderIdleTime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderIdleTime;
+		};
+		8EE6AFB0058D611B8D17F3F3 /* KitLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2546FD94C9360663CAA550DE /* XCRemoteSwiftPackageReference "LumiKitLLM" */;
+			productName = KitLLM;
+		};
+		8F3AFB889CB030E1F536C1EA /* ProviderConversation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderConversation;
+		};
+		901AF9256E6F5FD522807E22 /* ProviderPromptSuggestionExecutor */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2AF00D3ACF441E6A03465C71 /* XCRemoteSwiftPackageReference "LumiProviderPromptSuggestionExecutor" */;
+			productName = ProviderPromptSuggestionExecutor;
+		};
+		91FA2339D2849C2CC89CCEA4 /* ProviderMessageStreaming */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3E21511375621C1044A4B1AD /* XCRemoteSwiftPackageReference "LumiProviderMessageStreaming" */;
+			productName = ProviderMessageStreaming;
+		};
+		93122462BC876ED12F42D9B4 /* PluginMessageListStandard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginMessageListStandard;
+		};
+		93A89BC7884686B3D42C01B7 /* PluginLLMProviderAiRouter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7CE5D18C256E60A4B39EBAAB /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAiRouter" */;
+			productName = PluginLLMProviderAiRouter;
+		};
+		984BB15ABCD74B605AC0F0A9 /* PluginLLMProviderMiniMax */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 33E9C86D0B3B466D34B317D8 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderMiniMax" */;
+			productName = PluginLLMProviderMiniMax;
+		};
+		9AEA08CAA51C414E030A5F55 /* ProviderMessageRendering */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3093B1F65D357ACC906B9A1D /* XCRemoteSwiftPackageReference "LumiProviderMessageRendering" */;
+			productName = ProviderMessageRendering;
+		};
+		9DFDF51210EAEE415783B3A9 /* PluginLLMProviderAliyun */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E13230A7D5611B463413C80C /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderAliyun" */;
+			productName = PluginLLMProviderAliyun;
+		};
+		9FB775A7AE5E486CC3A6CD7B /* PluginAbout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B825577BF0CB89D81482739F /* XCRemoteSwiftPackageReference "LumiPluginAbout" */;
+			productName = PluginAbout;
+		};
+		A1715F9E1E6306725D08AE23 /* PluginLLMProviderSublyx */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C9BCB4008D4568326784E48D /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderSublyx" */;
+			productName = PluginLLMProviderSublyx;
+		};
+		A4A3238F06D2F6D8409B5BDD /* PluginSkill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginSkill;
+		};
+		A5C5F3FE4C6D228A11A80DE6 /* PluginLLMProviderTencent */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5B8DDCE21A37B7E08334C688 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderTencent" */;
+			productName = PluginLLMProviderTencent;
+		};
+		A5EE0B57C5C7014563C9063C /* PluginChatScreenshot */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginChatScreenshot;
+		};
+		A625A7558C45E9C1710C3302 /* PluginLLMProviderLPgpt */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD7AF57D49B612C99B0864F2 /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderLPgpt" */;
+			productName = PluginLLMProviderLPgpt;
+		};
+		A929E8F9B7CA9DE149B9C468 /* PluginConversationBehavior */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationBehavior;
+		};
+		A92A9F721B5BFFFAE38C2CA6 /* PluginThemePack */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7728117A6E47B2F3BC6C4263 /* XCRemoteSwiftPackageReference "LumiPluginThemePack" */;
+			productName = PluginThemePack;
+		};
+		B07D90E08DDDBA2E976D5681 /* PluginThemeManager */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3ECD393EF3B5916929B408FA /* XCRemoteSwiftPackageReference "LumiPluginThemeManager" */;
+			productName = PluginThemeManager;
+		};
+		B16CC37749C0710EB123967C /* ProviderLLMContext */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 810F10C525739F118158F10D /* XCRemoteSwiftPackageReference "LumiProviderLLMContext" */;
+			productName = ProviderLLMContext;
+		};
+		B41EE7013872B5D4955EA456 /* LumiUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EDD2071F50B40A950944D0EC /* XCRemoteSwiftPackageReference "LumiUI" */;
+			productName = LumiUI;
+		};
+		B53D0F9D608A1BFA3E5E23D2 /* PluginConversationTitle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginConversationTitle;
+		};
+		B5D809E351AA51799112CAC7 /* ProviderSettingView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1FB41718F91798CB007A7AB /* XCRemoteSwiftPackageReference "LumiSettings" */;
+			productName = ProviderSettingView;
+		};
+		C4AD3AF5CBCB980CC76F9FDF /* PluginLLMProviderOpenAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27DD6F07B8DAFC8939F83814 /* XCRemoteSwiftPackageReference "LumiChat" */;
+			productName = PluginLLMProviderOpenAI;
+		};
+		C695322D7A75935E5FDCF2BD /* ProviderConversationInputBlock */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DE007A561F25DED742E21B5F /* XCRemoteSwiftPackageReference "LumiProviderConversationInputBlock" */;
+			productName = ProviderConversationInputBlock;
+		};
+		C83E13E62A37884578FF16CB /* ProviderDocsView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderDocsView;
+		};
+		CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6CD8107849BFCE53C9B3942C /* XCRemoteSwiftPackageReference "LumiFactory" */;
+			productName = LumiFactory;
+		};
+		CBECA986C844414950AD3C9F /* ProviderSkill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderSkill;
+		};
+		D593AF06C20062FDE607B078 /* PluginLLMProviderHyperAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE10DEE11E1630518080CD1A /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderHyperAPI" */;
+			productName = PluginLLMProviderHyperAPI;
+		};
+		D5A1955BD4259D68300D3C22 /* PluginSettingView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 420ECB1772DA4E2DDE25B8DA /* XCRemoteSwiftPackageReference "LumiPluginSettingView" */;
+			productName = PluginSettingView;
+		};
+		D64FA992C76D5F9527843448 /* ProviderRailView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderRailView;
+		};
+		D8F09DDF083A3C6B9CB25473 /* ProviderCommand */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderCommand;
+		};
+		DD48351F0AC7932219C85239 /* ProviderToolManager */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC4EF641091147CC2E17E565 /* XCRemoteSwiftPackageReference "LumiProviderToolManager" */;
+			productName = ProviderToolManager;
+		};
+		E8D57DFAA6F1AB170D5E2B86 /* LumiThemePack */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD0D3E08FC9EFFE18C78DF45 /* XCRemoteSwiftPackageReference "LumiThemePack" */;
+			productName = LumiThemePack;
+		};
+		E90945B06379D1530EF0B505 /* ProviderAgentRules */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED8AC86B2299F092828682D9 /* XCRemoteSwiftPackageReference "LumiProviders" */;
+			productName = ProviderAgentRules;
+		};
+		F03D3499E4EBCF90A1921D93 /* PluginConversationList */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 87A347CEB424B7E49EC5A899 /* XCRemoteSwiftPackageReference "LumiPluginConversationList" */;
+			productName = PluginConversationList;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C156DD33915B495E65031E46 /* Project object */;
+}

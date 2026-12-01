@@ -1,0 +1,57 @@
+/* Trove plugin strings — 简体中文 */
+
+"trove.title" = "对象存储";
+"trove.buckets.title" = "存储桶";
+"trove.buckets.empty.title" = "暂无存储桶";
+"trove.buckets.empty.description" = "当前连接下没有可见的存储桶。";
+"trove.objects.noBucket.title" = "请选择存储桶";
+"trove.objects.noBucket.description" = "在左侧选择一个存储桶来浏览其中的对象。";
+"trove.objects.empty.title" = "空文件夹";
+"trove.objects.empty.description" = "上传一个文件开始使用。";
+"trove.no.connection.title" = "还没有连接";
+"trove.no.connection.description" = "添加一个阿里云 OSS 连接，开始浏览你的存储桶。";
+"trove.connection.select" = "选择连接";
+"trove.connection.new" = "新建连接";
+"trove.connection.edit" = "编辑连接";
+"trove.loading" = "加载中…";
+
+"trove.action.refresh" = "刷新";
+"trove.action.upload" = "上传";
+"trove.action.download" = "下载";
+"trove.action.delete" = "删除";
+"trove.action.copyURL" = "复制签名链接";
+"trove.action.open" = "打开";
+"trove.action.loadMore" = "加载更多";
+"trove.action.addConnection" = "添加连接";
+"trove.action.edit" = "编辑";
+"trove.action.testConnection" = "测试连接";
+"trove.action.save" = "保存";
+"trove.action.cancel" = "取消";
+
+"trove.field.name" = "名称";
+"trove.field.endpoint" = "Endpoint";
+"trove.field.region" = "地域";
+"trove.field.accessKeyID" = "AccessKey ID";
+"trove.field.accessKeySecret" = "AccessKey Secret";
+"trove.field.securityToken" = "STS Token";
+"trove.field.defaultBucket" = "默认存储桶";
+"trove.field.secret.placeholder" = "粘贴 AccessKey Secret";
+"trove.field.secret.keep" = "留空表示保留已保存的密钥";
+"trove.field.optional" = "可选";
+
+"trove.delete.confirm.title" = "删除选中的项目？";
+"trove.delete.confirm.message" = "%d 个项目将被永久删除。";
+"trove.error.invalidProfile" = "请先填写名称、Endpoint 和 AccessKey ID。";
+"trove.error.missingSecret" = "请输入 AccessKey Secret（或使用已保存的密钥）。";
+
+"trove.status.bucketsCount" = "已连接 %d 个存储桶";
+"trove.status.objectsCount" = "%d 个项目";
+"trove.status.uploaded" = "已上传 %d 个文件";
+"trove.status.downloaded" = "已下载 %@";
+"trove.status.deleted" = "已删除 %d 个对象";
+"trove.status.copied" = "签名链接已复制到剪贴板";
+
+"trove.settings.title" = "对象存储";
+"trove.settings.connections" = "连接";
+"trove.settings.active" = "使用中";
+"trove.settings.hint" = "AccessKey 密钥保存在 macOS 钥匙串中，Trove 数据目录只保留 Endpoint 和 Key ID。";
