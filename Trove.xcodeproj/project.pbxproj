@@ -7,105 +7,107 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		03CF5D4A04D18D889F4E1FD7 /* PluginConversationState in Frameworks */ = {isa = PBXBuildFile; productRef = 00C6411BE8EAC4E8CBA5C299 /* PluginConversationState */; };
-		0634EAB110F8F53F6F1177D3 /* ProviderChatSection in Frameworks */ = {isa = PBXBuildFile; productRef = 12BD16171C42EC30E76974A2 /* ProviderChatSection */; };
-		063CC5FF05E2CB4B19F3BA57 /* PluginLLMProviderOpenAI in Frameworks */ = {isa = PBXBuildFile; productRef = C4AD3AF5CBCB980CC76F9FDF /* PluginLLMProviderOpenAI */; };
-		0641A4F3C91851C215F37E08 /* PluginChatEmptyState in Frameworks */ = {isa = PBXBuildFile; productRef = 1CB19DAE45416746529C2A3C /* PluginChatEmptyState */; };
-		089DD7CAA224CF78E2AEA879 /* ProviderProject in Frameworks */ = {isa = PBXBuildFile; productRef = 27C7A87CF90D439C471156A1 /* ProviderProject */; };
-		09174790A3ECB3F2C6B20C9F /* ProviderSkill in Frameworks */ = {isa = PBXBuildFile; productRef = CBECA986C844414950AD3C9F /* ProviderSkill */; };
-		11598042D9A0A733CD2EB58F /* LumiUI in Frameworks */ = {isa = PBXBuildFile; productRef = B41EE7013872B5D4955EA456 /* LumiUI */; };
-		116B193623AF19F280A321BD /* ProviderLegacyData in Frameworks */ = {isa = PBXBuildFile; productRef = 6500138886800F3E9608B716 /* ProviderLegacyData */; };
-		13BBFC547B88EB015EDD5F78 /* PluginMessageListStandard in Frameworks */ = {isa = PBXBuildFile; productRef = 93122462BC876ED12F42D9B4 /* PluginMessageListStandard */; };
-		13D62EB6397842DE2851785D /* PluginAbout in Frameworks */ = {isa = PBXBuildFile; productRef = 9FB775A7AE5E486CC3A6CD7B /* PluginAbout */; };
-		163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAliyun in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFDF51210EAEE415783B3A9 /* PluginLLMProviderAliyun */; };
-		1D2D0CD4D4E6194B94E1D301 /* PluginLLMProviderAiRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 93A89BC7884686B3D42C01B7 /* PluginLLMProviderAiRouter */; };
-		24B68E6F41451DD3F47E42A2 /* ProviderAgentLoop in Frameworks */ = {isa = PBXBuildFile; productRef = 2CCB7158F307DB3132FF26A6 /* ProviderAgentLoop */; };
-		24B883CA51A7D18DB14D9F45 /* PluginConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 209D2BC0F374B12B00CAAB7B /* PluginConversationInput */; };
-		2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderSettings in Frameworks */ = {isa = PBXBuildFile; productRef = 13DE9B42CBD617397760B0CC /* PluginLLMProviderSettings */; };
-		2D90C1A6438F4E8A5E5A7572 /* LumiFactory in Frameworks */ = {isa = PBXBuildFile; productRef = CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */; };
-		2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderOpenCode in Frameworks */ = {isa = PBXBuildFile; productRef = 589F0CF57F6790638C4BBC41 /* PluginLLMProviderOpenCode */; };
-		3074AD76631B76D175B5887A /* PluginConversationList in Frameworks */ = {isa = PBXBuildFile; productRef = F03D3499E4EBCF90A1921D93 /* PluginConversationList */; };
-		33A61D62D3C69E2BE76A1A8D /* ProviderStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 3E1D766956618A82550303D2 /* ProviderStorage */; };
-		365DD03CD215632148A6CC77 /* PluginAliyunOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 44608546DACFBDB5B319B8EA /* PluginAliyunOSS */; };
-		3796B623ED24E83819155C7A /* PluginThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = A92A9F721B5BFFFAE38C2CA6 /* PluginThemePack */; };
-		37B98141CA1F6B0EE1663702 /* ProviderNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D8E805F60D25DE22530F336 /* ProviderNetwork */; };
-		387923FEFC34D6C0FB988D04 /* PluginSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = D5A1955BD4259D68300D3C22 /* PluginSettingView */; };
-		3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 70E2098E16B1BCA9098AED4F /* PluginLLMProviderOpenRouter */; };
-		41B29047BC9185345C61C79A /* ProviderConversation in Frameworks */ = {isa = PBXBuildFile; productRef = 8F3AFB889CB030E1F536C1EA /* ProviderConversation */; };
-		43A86390DE9E93CC0E42BEDC /* PluginChatFileAttachment in Frameworks */ = {isa = PBXBuildFile; productRef = 053E4907441D26C1A70C1159 /* PluginChatFileAttachment */; };
-		486921C2AB13FA48C4535177 /* PluginSettingGeneral in Frameworks */ = {isa = PBXBuildFile; productRef = 1524A12F522306BCC27839D4 /* PluginSettingGeneral */; };
-		48DFA572D5AFC8872BE11D38 /* ProviderLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = B16CC37749C0710EB123967C /* ProviderLLMContext */; };
-		4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderMegaLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 83F9300EAF51F2C6A23292D6 /* PluginLLMProviderMegaLLM */; };
-		4F0054B43F7F76A85C273100 /* ProviderWebServer in Frameworks */ = {isa = PBXBuildFile; productRef = 5B1B4241448FAC1159AE50D0 /* ProviderWebServer */; };
-		4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMiniMax in Frameworks */ = {isa = PBXBuildFile; productRef = 984BB15ABCD74B605AC0F0A9 /* PluginLLMProviderMiniMax */; };
-		50F1FE0AA462B6F80A933DE0 /* ProviderLifecycleHooks in Frameworks */ = {isa = PBXBuildFile; productRef = 55D6ECCD3D8952A36F08E848 /* ProviderLifecycleHooks */; };
-		511BBAE48E052352CE0666BC /* LumiThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = E8D57DFAA6F1AB170D5E2B86 /* LumiThemePack */; };
-		55D2D6D6E6A353F16E8E660E /* PluginLLMProviderTencent in Frameworks */ = {isa = PBXBuildFile; productRef = A5C5F3FE4C6D228A11A80DE6 /* PluginLLMProviderTencent */; };
-		5A68F45BD78C025C25D3C82F /* ProviderDocsView in Frameworks */ = {isa = PBXBuildFile; productRef = C83E13E62A37884578FF16CB /* ProviderDocsView */; };
-		5D05C2576372B49C1C701EF1 /* PluginConversationElapsedTime in Frameworks */ = {isa = PBXBuildFile; productRef = 07AC44E09738EAB2885A5462 /* PluginConversationElapsedTime */; };
-		5E09E6652E0F6E695E53B8F2 /* ProviderTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 6D5CE5D9D59BAB364AF8C92E /* ProviderTheme */; };
-		5EA7D731A49AA23607CABA69 /* PluginLLMProviderAnthropic in Frameworks */ = {isa = PBXBuildFile; productRef = 12D345379BCA18890094E22A /* PluginLLMProviderAnthropic */; };
-		60F4B25826D1D66B14B96F1D /* PluginLLMProviderHappyCode in Frameworks */ = {isa = PBXBuildFile; productRef = 654F8095FCE4693B8C9AA392 /* PluginLLMProviderHappyCode */; };
-		62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderXiaomi in Frameworks */ = {isa = PBXBuildFile; productRef = 15EE74BC326ADC860A80DB60 /* PluginLLMProviderXiaomi */; };
-		6536C247EE80073730C321E7 /* ProviderConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 4011C04A4F712B0971E0AEEC /* ProviderConversationInput */; };
-		65DF8F24D8D01C7FC2AB9026 /* PluginChatScreenshot in Frameworks */ = {isa = PBXBuildFile; productRef = A5EE0B57C5C7014563C9063C /* PluginChatScreenshot */; };
-		69126F3E62E1E7941153C794 /* ProviderMessageStreaming in Frameworks */ = {isa = PBXBuildFile; productRef = 91FA2339D2849C2CC89CCEA4 /* ProviderMessageStreaming */; };
-		6B13422343EFEE633DFC65E3 /* ProviderContentView in Frameworks */ = {isa = PBXBuildFile; productRef = 2FFD4E38E8834A5503D7A960 /* ProviderContentView */; };
-		6CA3FED38557BB386EB68B2A /* ProviderIdleTime in Frameworks */ = {isa = PBXBuildFile; productRef = 8C28CE0A397DA6AC210988CC /* ProviderIdleTime */; };
-		72183197AA5B251DB7CA8856 /* PluginConversationExport in Frameworks */ = {isa = PBXBuildFile; productRef = 68F524D34FFF0883A03B6E26 /* PluginConversationExport */; };
-		76753AE76FB8CC5E29BDBA53 /* ProviderLLMManager in Frameworks */ = {isa = PBXBuildFile; productRef = 04CE8693CE21439078190D83 /* ProviderLLMManager */; };
-		7BCC499475E98F32D9B49098 /* ProviderRailView in Frameworks */ = {isa = PBXBuildFile; productRef = D64FA992C76D5F9527843448 /* ProviderRailView */; };
-		7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHyperAPI in Frameworks */ = {isa = PBXBuildFile; productRef = D593AF06C20062FDE607B078 /* PluginLLMProviderHyperAPI */; };
-		7F4BA473DBC8C8C348478CE6 /* PluginConversationBehavior in Frameworks */ = {isa = PBXBuildFile; productRef = A929E8F9B7CA9DE149B9C468 /* PluginConversationBehavior */; };
+		03CF5D4A04D18D889F4E1FD7 /* PluginConversationSpeed in Frameworks */ = {isa = PBXBuildFile; productRef = 533FBB24B0033275F2978779 /* PluginConversationSpeed */; };
+		0634EAB110F8F53F6F1177D3 /* ProviderAgentRules in Frameworks */ = {isa = PBXBuildFile; productRef = E90945B06379D1530EF0B505 /* ProviderAgentRules */; };
+		063CC5FF05E2CB4B19F3BA57 /* PluginLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = 1387DD1FE1ED95EBFA66BB68 /* PluginLLMContext */; };
+		0641A4F3C91851C215F37E08 /* PluginAliyunOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 44608546DACFBDB5B319B8EA /* PluginAliyunOSS */; };
+		089DD7CAA224CF78E2AEA879 /* ProviderNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D8E805F60D25DE22530F336 /* ProviderNetwork */; };
+		09174790A3ECB3F2C6B20C9F /* ProviderRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 5D481E58626B46BCE1F409F5 /* ProviderRootView */; };
+		11598042D9A0A733CD2EB58F /* KitLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 8EE6AFB0058D611B8D17F3F3 /* KitLLM */; };
+		116B193623AF19F280A321BD /* ProviderExternalFile in Frameworks */ = {isa = PBXBuildFile; productRef = 4682CF5F17981D2574389775 /* ProviderExternalFile */; };
+		13BBFC547B88EB015EDD5F78 /* PluginLLMProviderSettings in Frameworks */ = {isa = PBXBuildFile; productRef = 13DE9B42CBD617397760B0CC /* PluginLLMProviderSettings */; };
+		13D62EB6397842DE2851785D /* ProviderUninstall in Frameworks */ = {isa = PBXBuildFile; productRef = 88E40EA29B88337444E6CEF3 /* ProviderUninstall */; };
+		163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAiRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 93A89BC7884686B3D42C01B7 /* PluginLLMProviderAiRouter */; };
+		1D2D0CD4D4E6194B94E1D301 /* PluginToolActivity in Frameworks */ = {isa = PBXBuildFile; productRef = 08447B8E1017534B9E1ADC20 /* PluginToolActivity */; };
+		24B68E6F41451DD3F47E42A2 /* ProviderToolManager in Frameworks */ = {isa = PBXBuildFile; productRef = DD48351F0AC7932219C85239 /* ProviderToolManager */; };
+		24B883CA51A7D18DB14D9F45 /* PluginConversationFork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D9441299315DE3358A207B8 /* PluginConversationFork */; };
+		2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderOpenAI in Frameworks */ = {isa = PBXBuildFile; productRef = C4AD3AF5CBCB980CC76F9FDF /* PluginLLMProviderOpenAI */; };
+		2D90C1A6438F4E8A5E5A7572 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 7544C918DBA31EFEEDE6A87D /* Sparkle */; };
+		2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderMiniMax in Frameworks */ = {isa = PBXBuildFile; productRef = 984BB15ABCD74B605AC0F0A9 /* PluginLLMProviderMiniMax */; };
+		3074AD76631B76D175B5887A /* PluginAbout in Frameworks */ = {isa = PBXBuildFile; productRef = 9FB775A7AE5E486CC3A6CD7B /* PluginAbout */; };
+		33A61D62D3C69E2BE76A1A8D /* ProviderSkill in Frameworks */ = {isa = PBXBuildFile; productRef = CBECA986C844414950AD3C9F /* ProviderSkill */; };
+		365DD03CD215632148A6CC77 /* LumiThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = E8D57DFAA6F1AB170D5E2B86 /* LumiThemePack */; };
+		3796B623ED24E83819155C7A /* PluginThemeManager in Frameworks */ = {isa = PBXBuildFile; productRef = B07D90E08DDDBA2E976D5681 /* PluginThemeManager */; };
+		37B98141CA1F6B0EE1663702 /* ProviderIdleTime in Frameworks */ = {isa = PBXBuildFile; productRef = 8C28CE0A397DA6AC210988CC /* ProviderIdleTime */; };
+		387923FEFC34D6C0FB988D04 /* PluginSettingGeneral in Frameworks */ = {isa = PBXBuildFile; productRef = 1524A12F522306BCC27839D4 /* PluginSettingGeneral */; };
+		3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenCode in Frameworks */ = {isa = PBXBuildFile; productRef = 589F0CF57F6790638C4BBC41 /* PluginLLMProviderOpenCode */; };
+		41B29047BC9185345C61C79A /* ProviderContentView in Frameworks */ = {isa = PBXBuildFile; productRef = 2FFD4E38E8834A5503D7A960 /* ProviderContentView */; };
+		43A86390DE9E93CC0E42BEDC /* PluginThemePack in Frameworks */ = {isa = PBXBuildFile; productRef = A92A9F721B5BFFFAE38C2CA6 /* PluginThemePack */; };
+		486921C2AB13FA48C4535177 /* PluginConversationNew in Frameworks */ = {isa = PBXBuildFile; productRef = 29961E2C16DBF02488D681DD /* PluginConversationNew */; };
+		48DFA572D5AFC8872BE11D38 /* ProviderLifecycleHooks in Frameworks */ = {isa = PBXBuildFile; productRef = 55D6ECCD3D8952A36F08E848 /* ProviderLifecycleHooks */; };
+		4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderLPgpt in Frameworks */ = {isa = PBXBuildFile; productRef = A625A7558C45E9C1710C3302 /* PluginLLMProviderLPgpt */; };
+		4F0054B43F7F76A85C273100 /* ProviderLegacyData in Frameworks */ = {isa = PBXBuildFile; productRef = 6500138886800F3E9608B716 /* ProviderLegacyData */; };
+		4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMegaLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 83F9300EAF51F2C6A23292D6 /* PluginLLMProviderMegaLLM */; };
+		50F1FE0AA462B6F80A933DE0 /* ProviderConversationInputBlock in Frameworks */ = {isa = PBXBuildFile; productRef = C695322D7A75935E5FDCF2BD /* ProviderConversationInputBlock */; };
+		511BBAE48E052352CE0666BC /* PluginLLMProviderZhipu in Frameworks */ = {isa = PBXBuildFile; productRef = 8882FD87E37FBE208C2AEBE5 /* PluginLLMProviderZhipu */; };
+		55D2D6D6E6A353F16E8E660E /* PluginLLMProviderSublyx in Frameworks */ = {isa = PBXBuildFile; productRef = A1715F9E1E6306725D08AE23 /* PluginLLMProviderSublyx */; };
+		5A68F45BD78C025C25D3C82F /* ProviderDeveloperMode in Frameworks */ = {isa = PBXBuildFile; productRef = 3082912414456216AB562A88 /* ProviderDeveloperMode */; };
+		5D05C2576372B49C1C701EF1 /* PluginConversationCacheHitRate in Frameworks */ = {isa = PBXBuildFile; productRef = 4B7F84D5872937BB79ACDB9F /* PluginConversationCacheHitRate */; };
+		5E09E6652E0F6E695E53B8F2 /* ProviderStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 3E1D766956618A82550303D2 /* ProviderStorage */; };
+		5EA7D731A49AA23607CABA69 /* PluginLLMProviderAliyun in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFDF51210EAEE415783B3A9 /* PluginLLMProviderAliyun */; };
+		60F4B25826D1D66B14B96F1D /* PluginLLMProviderFlyMux in Frameworks */ = {isa = PBXBuildFile; productRef = 256E86EF9BF58AC257C6F42F /* PluginLLMProviderFlyMux */; };
+		610270FC4DCEEBC8B625186E /* UpdateController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAAB3D0459F9381B4D1C2FBA /* UpdateController.swift */; };
+		62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderTencent in Frameworks */ = {isa = PBXBuildFile; productRef = A5C5F3FE4C6D228A11A80DE6 /* PluginLLMProviderTencent */; };
+		6536C247EE80073730C321E7 /* ProviderConversation in Frameworks */ = {isa = PBXBuildFile; productRef = 8F3AFB889CB030E1F536C1EA /* ProviderConversation */; };
+		65DF8F24D8D01C7FC2AB9026 /* PluginChatFileAttachment in Frameworks */ = {isa = PBXBuildFile; productRef = 053E4907441D26C1A70C1159 /* PluginChatFileAttachment */; };
+		69126F3E62E1E7941153C794 /* ProviderMessageRendering in Frameworks */ = {isa = PBXBuildFile; productRef = 9AEA08CAA51C414E030A5F55 /* ProviderMessageRendering */; };
+		6B13422343EFEE633DFC65E3 /* ProviderCommand in Frameworks */ = {isa = PBXBuildFile; productRef = D8F09DDF083A3C6B9CB25473 /* ProviderCommand */; };
+		6CA3FED38557BB386EB68B2A /* ProviderDocsView in Frameworks */ = {isa = PBXBuildFile; productRef = C83E13E62A37884578FF16CB /* ProviderDocsView */; };
+		72183197AA5B251DB7CA8856 /* PluginConversationElapsedTime in Frameworks */ = {isa = PBXBuildFile; productRef = 07AC44E09738EAB2885A5462 /* PluginConversationElapsedTime */; };
+		76753AE76FB8CC5E29BDBA53 /* ProviderLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = B16CC37749C0710EB123967C /* ProviderLLMContext */; };
+		7BCC499475E98F32D9B49098 /* ProviderPromptSuggestion in Frameworks */ = {isa = PBXBuildFile; productRef = 8C0DD80D484EE75CFE10ABA2 /* ProviderPromptSuggestion */; };
+		7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHappyCode in Frameworks */ = {isa = PBXBuildFile; productRef = 654F8095FCE4693B8C9AA392 /* PluginLLMProviderHappyCode */; };
+		7F4BA473DBC8C8C348478CE6 /* PluginChatScreenshot in Frameworks */ = {isa = PBXBuildFile; productRef = A5EE0B57C5C7014563C9063C /* PluginChatScreenshot */; };
 		80FBAA4626309627A9A05042 /* TroveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AB3E897917FD2A552BCBF5 /* TroveApp.swift */; };
-		8249D23F72AA15E5564AA641 /* ProviderToolManager in Frameworks */ = {isa = PBXBuildFile; productRef = DD48351F0AC7932219C85239 /* ProviderToolManager */; };
-		845DECBF4CA33015AC6C1E5F /* PluginLLMProviderDeepSeek in Frameworks */ = {isa = PBXBuildFile; productRef = 257D334F803A002DC0886E59 /* PluginLLMProviderDeepSeek */; };
-		86719E5A20A018479144DF5F /* PluginConversationTokenUsage in Frameworks */ = {isa = PBXBuildFile; productRef = 89148045077A45D9ED57675A /* PluginConversationTokenUsage */; };
+		8249D23F72AA15E5564AA641 /* ProviderSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = B5D809E351AA51799112CAC7 /* ProviderSettingView */; };
+		845DECBF4CA33015AC6C1E5F /* PluginLLMProviderCommandCode in Frameworks */ = {isa = PBXBuildFile; productRef = 171ED4FECEBD166EBE839993 /* PluginLLMProviderCommandCode */; };
+		86719E5A20A018479144DF5F /* PluginConversationTitle in Frameworks */ = {isa = PBXBuildFile; productRef = B53D0F9D608A1BFA3E5E23D2 /* PluginConversationTitle */; };
 		8AAE43469E777714F5B5A622 /* TroveChatSuggestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48DA925C9CB124635B794941 /* TroveChatSuggestions.swift */; };
-		8B86832091F88F0C32A909BD /* PluginMessageRenderer in Frameworks */ = {isa = PBXBuildFile; productRef = 66AC8289EBA7463FB0B469C2 /* PluginMessageRenderer */; };
-		90268355C365840642D68157 /* ProviderSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = B5D809E351AA51799112CAC7 /* ProviderSettingView */; };
-		92E1C51351113DD6284B009B /* PluginLLMProviderFlyMux in Frameworks */ = {isa = PBXBuildFile; productRef = 256E86EF9BF58AC257C6F42F /* PluginLLMProviderFlyMux */; };
-		9385D8AD59E3487EA69230ED /* PluginLLMProviderKimiCode in Frameworks */ = {isa = PBXBuildFile; productRef = 6B11D232EC655241D33D448D /* PluginLLMProviderKimiCode */; };
+		8B86832091F88F0C32A909BD /* PluginMessageListStandard in Frameworks */ = {isa = PBXBuildFile; productRef = 93122462BC876ED12F42D9B4 /* PluginMessageListStandard */; };
+		8EB19B406619871D5C30BB02 /* ProviderWebServer in Frameworks */ = {isa = PBXBuildFile; productRef = 5B1B4241448FAC1159AE50D0 /* ProviderWebServer */; };
+		90268355C365840642D68157 /* LumiUI in Frameworks */ = {isa = PBXBuildFile; productRef = B41EE7013872B5D4955EA456 /* LumiUI */; };
+		92E1C51351113DD6284B009B /* PluginLLMProviderFeifeimiao in Frameworks */ = {isa = PBXBuildFile; productRef = 4EDA34BEB91156A294DAE50C /* PluginLLMProviderFeifeimiao */; };
+		9385D8AD59E3487EA69230ED /* PluginLLMProviderHyperAPI in Frameworks */ = {isa = PBXBuildFile; productRef = D593AF06C20062FDE607B078 /* PluginLLMProviderHyperAPI */; };
 		9737C2CB94698F6076EDA930 /* TroveHostManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */; };
-		98A68A204714181B77D91DD7 /* PluginConversationFork in Frameworks */ = {isa = PBXBuildFile; productRef = 5D9441299315DE3358A207B8 /* PluginConversationFork */; };
-		A2D79C5A26B880E61269DBF4 /* ProviderPromptSuggestion in Frameworks */ = {isa = PBXBuildFile; productRef = 8C0DD80D484EE75CFE10ABA2 /* ProviderPromptSuggestion */; };
-		A4B5BF362DDA0FCD126585F1 /* PluginConversationNew in Frameworks */ = {isa = PBXBuildFile; productRef = 29961E2C16DBF02488D681DD /* PluginConversationNew */; };
-		AB0D58402C05538C9F6AE5E3 /* ProviderPromptSuggestionExecutor in Frameworks */ = {isa = PBXBuildFile; productRef = 901AF9256E6F5FD522807E22 /* ProviderPromptSuggestionExecutor */; };
-		AC782057C65EE4F4EE1660D8 /* PluginConversationMode in Frameworks */ = {isa = PBXBuildFile; productRef = 174B8EFA32C0C2D10C42907C /* PluginConversationMode */; };
-		B4104AC809F58DCF497261C3 /* PluginSkill in Frameworks */ = {isa = PBXBuildFile; productRef = A4A3238F06D2F6D8409B5BDD /* PluginSkill */; };
-		B8781C17926442AC41DF3B02 /* ProviderDeveloperMode in Frameworks */ = {isa = PBXBuildFile; productRef = 3082912414456216AB562A88 /* ProviderDeveloperMode */; };
-		BADD1C935C35A7DFEADEE020 /* KernelCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4DB2A2F05CA54E37A4EB4F2A /* KernelCore */; };
-		BC26B9C7D29EEF0ACF545DEC /* PluginToolActivity in Frameworks */ = {isa = PBXBuildFile; productRef = 08447B8E1017534B9E1ADC20 /* PluginToolActivity */; };
-		BC44382BE9C7A9B6B594969F /* PluginConversationTitle in Frameworks */ = {isa = PBXBuildFile; productRef = B53D0F9D608A1BFA3E5E23D2 /* PluginConversationTitle */; };
-		BF02814DED811B47E429D845 /* ProviderUninstall in Frameworks */ = {isa = PBXBuildFile; productRef = 88E40EA29B88337444E6CEF3 /* ProviderUninstall */; };
-		C070920268092A89400338B6 /* ProviderExternalFile in Frameworks */ = {isa = PBXBuildFile; productRef = 4682CF5F17981D2574389775 /* ProviderExternalFile */; };
-		C1997CA9718FC805706BE390 /* PluginThemeManager in Frameworks */ = {isa = PBXBuildFile; productRef = B07D90E08DDDBA2E976D5681 /* PluginThemeManager */; };
-		C2850C4F9257F3D2D2858ABA /* PluginLLMProviderCommandCode in Frameworks */ = {isa = PBXBuildFile; productRef = 171ED4FECEBD166EBE839993 /* PluginLLMProviderCommandCode */; };
-		C397B29F2026BDEAA56ECCB3 /* ProviderConversationInputBlock in Frameworks */ = {isa = PBXBuildFile; productRef = C695322D7A75935E5FDCF2BD /* ProviderConversationInputBlock */; };
-		C60DB2EE172C0BF780FC525C /* PluginLLMContext in Frameworks */ = {isa = PBXBuildFile; productRef = 1387DD1FE1ED95EBFA66BB68 /* PluginLLMContext */; };
-		C6EC59809FDAED0A4042D51C /* KitLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 8EE6AFB0058D611B8D17F3F3 /* KitLLM */; };
-		CF120049A47D822262B22CA0 /* ProviderMessageRendering in Frameworks */ = {isa = PBXBuildFile; productRef = 9AEA08CAA51C414E030A5F55 /* ProviderMessageRendering */; };
+		98A68A204714181B77D91DD7 /* PluginConversationExport in Frameworks */ = {isa = PBXBuildFile; productRef = 68F524D34FFF0883A03B6E26 /* PluginConversationExport */; };
+		A2D79C5A26B880E61269DBF4 /* ProviderProject in Frameworks */ = {isa = PBXBuildFile; productRef = 27C7A87CF90D439C471156A1 /* ProviderProject */; };
+		A4B5BF362DDA0FCD126585F1 /* PluginConversationList in Frameworks */ = {isa = PBXBuildFile; productRef = F03D3499E4EBCF90A1921D93 /* PluginConversationList */; };
+		AB0D58402C05538C9F6AE5E3 /* ProviderMessageStreaming in Frameworks */ = {isa = PBXBuildFile; productRef = 91FA2339D2849C2CC89CCEA4 /* ProviderMessageStreaming */; };
+		AC782057C65EE4F4EE1660D8 /* PluginConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 209D2BC0F374B12B00CAAB7B /* PluginConversationInput */; };
+		B4104AC809F58DCF497261C3 /* PluginModelSelector in Frameworks */ = {isa = PBXBuildFile; productRef = 5E059ED453894444153E59B9 /* PluginModelSelector */; };
+		B8781C17926442AC41DF3B02 /* ProviderConversationInput in Frameworks */ = {isa = PBXBuildFile; productRef = 4011C04A4F712B0971E0AEEC /* ProviderConversationInput */; };
+		BADD1C935C35A7DFEADEE020 /* LumiFactory in Frameworks */ = {isa = PBXBuildFile; productRef = CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */; };
+		BC26B9C7D29EEF0ACF545DEC /* PluginSkill in Frameworks */ = {isa = PBXBuildFile; productRef = A4A3238F06D2F6D8409B5BDD /* PluginSkill */; };
+		BC44382BE9C7A9B6B594969F /* PluginConversationStats in Frameworks */ = {isa = PBXBuildFile; productRef = 46E4FA2B7F00C2F504984150 /* PluginConversationStats */; };
+		BF02814DED811B47E429D845 /* ProviderTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 6D5CE5D9D59BAB364AF8C92E /* ProviderTheme */; };
+		C070920268092A89400338B6 /* PluginChatEmptyState in Frameworks */ = {isa = PBXBuildFile; productRef = 1CB19DAE45416746529C2A3C /* PluginChatEmptyState */; };
+		C1997CA9718FC805706BE390 /* PluginSettingView in Frameworks */ = {isa = PBXBuildFile; productRef = D5A1955BD4259D68300D3C22 /* PluginSettingView */; };
+		C2850C4F9257F3D2D2858ABA /* PluginLLMProviderAnthropic in Frameworks */ = {isa = PBXBuildFile; productRef = 12D345379BCA18890094E22A /* PluginLLMProviderAnthropic */; };
+		C397B29F2026BDEAA56ECCB3 /* ProviderAgentLoop in Frameworks */ = {isa = PBXBuildFile; productRef = 2CCB7158F307DB3132FF26A6 /* ProviderAgentLoop */; };
+		C60DB2EE172C0BF780FC525C /* PluginConversationVerbosity in Frameworks */ = {isa = PBXBuildFile; productRef = 8BC848BCAA73C2342810EDBC /* PluginConversationVerbosity */; };
+		C6EC59809FDAED0A4042D51C /* WorkbenchRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 6818CD5D0D3055F34FA372AD /* WorkbenchRootView */; };
+		CF120049A47D822262B22CA0 /* ProviderMessage in Frameworks */ = {isa = PBXBuildFile; productRef = 7D5C07C9DA300192E3D2468E /* ProviderMessage */; };
 		D4E495F9ADD6CAF8F79DF529 /* RootTrailingPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F175E369EF0993B0078B4F /* RootTrailingPane.swift */; };
-		D51E8B667C01AA8BF6CEE5AA /* PluginConversationSpeed in Frameworks */ = {isa = PBXBuildFile; productRef = 533FBB24B0033275F2978779 /* PluginConversationSpeed */; };
-		D719E11530E663E7EB953C35 /* WorkbenchRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 6818CD5D0D3055F34FA372AD /* WorkbenchRootView */; };
-		D74020CD7CC920A3CA7190E2 /* PluginConversationCacheHitRate in Frameworks */ = {isa = PBXBuildFile; productRef = 4B7F84D5872937BB79ACDB9F /* PluginConversationCacheHitRate */; };
-		DB4473EE1FCA6BE553FCCD47 /* ProviderRootView in Frameworks */ = {isa = PBXBuildFile; productRef = 5D481E58626B46BCE1F409F5 /* ProviderRootView */; };
-		DC60D31ADE0C1B8CF0385F24 /* PluginConversationStats in Frameworks */ = {isa = PBXBuildFile; productRef = 46E4FA2B7F00C2F504984150 /* PluginConversationStats */; };
-		DDF56F10A594BE94E393E99A /* PluginLLMProviderZhipu in Frameworks */ = {isa = PBXBuildFile; productRef = 8882FD87E37FBE208C2AEBE5 /* PluginLLMProviderZhipu */; };
-		DFA8FB798931391624653827 /* PluginLLMProviderStepFun in Frameworks */ = {isa = PBXBuildFile; productRef = 6F4329F05B36D673982B24A4 /* PluginLLMProviderStepFun */; };
-		E49E9357C6A850DA843A3407 /* ProviderActivityBar in Frameworks */ = {isa = PBXBuildFile; productRef = 1D75BC4F4E79EA77279C59F2 /* ProviderActivityBar */; };
-		E4AD5D6785EAA957EB4B9BEC /* PluginMessageSender in Frameworks */ = {isa = PBXBuildFile; productRef = 64EC3EDF1059EAF3B3D02D19 /* PluginMessageSender */; };
-		E925B5FFC034F4B5BAA3A057 /* PluginModelSelector in Frameworks */ = {isa = PBXBuildFile; productRef = 5E059ED453894444153E59B9 /* PluginModelSelector */; };
-		E9679DA6AD03AB109128CB65 /* PluginLLMProviderLPgpt in Frameworks */ = {isa = PBXBuildFile; productRef = A625A7558C45E9C1710C3302 /* PluginLLMProviderLPgpt */; };
-		ED5DADE31397B7C1818A9851 /* ProviderCommand in Frameworks */ = {isa = PBXBuildFile; productRef = D8F09DDF083A3C6B9CB25473 /* ProviderCommand */; };
-		ED947628D522C976981C6ED4 /* PluginLLMProviderFeifeimiao in Frameworks */ = {isa = PBXBuildFile; productRef = 4EDA34BEB91156A294DAE50C /* PluginLLMProviderFeifeimiao */; };
-		F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXybbz in Frameworks */ = {isa = PBXBuildFile; productRef = 69CE4C082063560BDBFACC60 /* PluginLLMProviderXybbz */; };
-		F4D8B3B240D6FC8AB81CAECF /* PluginConversationVerbosity in Frameworks */ = {isa = PBXBuildFile; productRef = 8BC848BCAA73C2342810EDBC /* PluginConversationVerbosity */; };
+		D51E8B667C01AA8BF6CEE5AA /* PluginConversationMode in Frameworks */ = {isa = PBXBuildFile; productRef = 174B8EFA32C0C2D10C42907C /* PluginConversationMode */; };
+		D719E11530E663E7EB953C35 /* KernelCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4DB2A2F05CA54E37A4EB4F2A /* KernelCore */; };
+		D74020CD7CC920A3CA7190E2 /* PluginConversationBehavior in Frameworks */ = {isa = PBXBuildFile; productRef = A929E8F9B7CA9DE149B9C468 /* PluginConversationBehavior */; };
+		DB4473EE1FCA6BE553FCCD47 /* ProviderRailView in Frameworks */ = {isa = PBXBuildFile; productRef = D64FA992C76D5F9527843448 /* ProviderRailView */; };
+		DC60D31ADE0C1B8CF0385F24 /* PluginConversationState in Frameworks */ = {isa = PBXBuildFile; productRef = 00C6411BE8EAC4E8CBA5C299 /* PluginConversationState */; };
+		DDF56F10A594BE94E393E99A /* PluginLLMProviderXybbz in Frameworks */ = {isa = PBXBuildFile; productRef = 69CE4C082063560BDBFACC60 /* PluginLLMProviderXybbz */; };
+		DFA8FB798931391624653827 /* PluginLLMProviderOpenRouter in Frameworks */ = {isa = PBXBuildFile; productRef = 70E2098E16B1BCA9098AED4F /* PluginLLMProviderOpenRouter */; };
+		E49E9357C6A850DA843A3407 /* ProviderPromptSuggestionExecutor in Frameworks */ = {isa = PBXBuildFile; productRef = 901AF9256E6F5FD522807E22 /* ProviderPromptSuggestionExecutor */; };
+		E4AD5D6785EAA957EB4B9BEC /* PluginMessageRenderer in Frameworks */ = {isa = PBXBuildFile; productRef = 66AC8289EBA7463FB0B469C2 /* PluginMessageRenderer */; };
+		E925B5FFC034F4B5BAA3A057 /* PluginMessageSender in Frameworks */ = {isa = PBXBuildFile; productRef = 64EC3EDF1059EAF3B3D02D19 /* PluginMessageSender */; };
+		E9679DA6AD03AB109128CB65 /* PluginLLMProviderKimiCode in Frameworks */ = {isa = PBXBuildFile; productRef = 6B11D232EC655241D33D448D /* PluginLLMProviderKimiCode */; };
+		ED5DADE31397B7C1818A9851 /* ProviderChatSection in Frameworks */ = {isa = PBXBuildFile; productRef = 12BD16171C42EC30E76974A2 /* ProviderChatSection */; };
+		ED947628D522C976981C6ED4 /* PluginLLMProviderDeepSeek in Frameworks */ = {isa = PBXBuildFile; productRef = 257D334F803A002DC0886E59 /* PluginLLMProviderDeepSeek */; };
+		F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXiaomi in Frameworks */ = {isa = PBXBuildFile; productRef = 15EE74BC326ADC860A80DB60 /* PluginLLMProviderXiaomi */; };
+		F4D8B3B240D6FC8AB81CAECF /* PluginConversationTokenUsage in Frameworks */ = {isa = PBXBuildFile; productRef = 89148045077A45D9ED57675A /* PluginConversationTokenUsage */; };
 		F524671BECFF1562F0170A8B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 113D572413DBA1C03A717B12 /* Assets.xcassets */; };
-		F5B46A79ABE0432B1527DBE0 /* ProviderAgentRules in Frameworks */ = {isa = PBXBuildFile; productRef = E90945B06379D1530EF0B505 /* ProviderAgentRules */; };
-		F7E1A514612AB34ABDDCAF79 /* ProviderMessage in Frameworks */ = {isa = PBXBuildFile; productRef = 7D5C07C9DA300192E3D2468E /* ProviderMessage */; };
+		F5B46A79ABE0432B1527DBE0 /* ProviderActivityBar in Frameworks */ = {isa = PBXBuildFile; productRef = 1D75BC4F4E79EA77279C59F2 /* ProviderActivityBar */; };
+		F7E1A514612AB34ABDDCAF79 /* ProviderLLMManager in Frameworks */ = {isa = PBXBuildFile; productRef = 04CE8693CE21439078190D83 /* ProviderLLMManager */; };
 		FA91B0C3A03347BAA1A039B8 /* TroveProviderAssembly.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C5219D6773955F5CB1904D /* TroveProviderAssembly.swift */; };
-		FF5492886CFD4A9CB0976830 /* PluginLLMProviderSublyx in Frameworks */ = {isa = PBXBuildFile; productRef = A1715F9E1E6306725D08AE23 /* PluginLLMProviderSublyx */; };
+		FF5492886CFD4A9CB0976830 /* PluginLLMProviderStepFun in Frameworks */ = {isa = PBXBuildFile; productRef = 6F4329F05B36D673982B24A4 /* PluginLLMProviderStepFun */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -122,6 +124,7 @@
 		A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TroveHostManifest.swift; sourceTree = "<group>"; };
 		CCF4D807CCE3A89B3776A598 /* ProviderWebServer */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProviderWebServer; path = Packages/ProviderWebServer; sourceTree = SOURCE_ROOT; };
 		D5A0CB08ED5D36E50A6FA4D8 /* Trove.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Trove.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAAB3D0459F9381B4D1C2FBA /* UpdateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateController.swift; sourceTree = "<group>"; };
 		FC23B264EA00174969FE9922 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -130,99 +133,100 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2D90C1A6438F4E8A5E5A7572 /* LumiFactory in Frameworks */,
-				BADD1C935C35A7DFEADEE020 /* KernelCore in Frameworks */,
-				D719E11530E663E7EB953C35 /* WorkbenchRootView in Frameworks */,
-				C6EC59809FDAED0A4042D51C /* KitLLM in Frameworks */,
-				11598042D9A0A733CD2EB58F /* LumiUI in Frameworks */,
-				90268355C365840642D68157 /* ProviderSettingView in Frameworks */,
-				8249D23F72AA15E5564AA641 /* ProviderToolManager in Frameworks */,
-				24B68E6F41451DD3F47E42A2 /* ProviderAgentLoop in Frameworks */,
-				C397B29F2026BDEAA56ECCB3 /* ProviderConversationInputBlock in Frameworks */,
-				50F1FE0AA462B6F80A933DE0 /* ProviderLifecycleHooks in Frameworks */,
-				48DFA572D5AFC8872BE11D38 /* ProviderLLMContext in Frameworks */,
-				76753AE76FB8CC5E29BDBA53 /* ProviderLLMManager in Frameworks */,
-				F7E1A514612AB34ABDDCAF79 /* ProviderMessage in Frameworks */,
-				CF120049A47D822262B22CA0 /* ProviderMessageRendering in Frameworks */,
-				69126F3E62E1E7941153C794 /* ProviderMessageStreaming in Frameworks */,
-				AB0D58402C05538C9F6AE5E3 /* ProviderPromptSuggestionExecutor in Frameworks */,
-				E49E9357C6A850DA843A3407 /* ProviderActivityBar in Frameworks */,
-				F5B46A79ABE0432B1527DBE0 /* ProviderAgentRules in Frameworks */,
-				0634EAB110F8F53F6F1177D3 /* ProviderChatSection in Frameworks */,
-				ED5DADE31397B7C1818A9851 /* ProviderCommand in Frameworks */,
-				6B13422343EFEE633DFC65E3 /* ProviderContentView in Frameworks */,
-				41B29047BC9185345C61C79A /* ProviderConversation in Frameworks */,
-				6536C247EE80073730C321E7 /* ProviderConversationInput in Frameworks */,
-				B8781C17926442AC41DF3B02 /* ProviderDeveloperMode in Frameworks */,
-				5A68F45BD78C025C25D3C82F /* ProviderDocsView in Frameworks */,
-				6CA3FED38557BB386EB68B2A /* ProviderIdleTime in Frameworks */,
-				37B98141CA1F6B0EE1663702 /* ProviderNetwork in Frameworks */,
-				089DD7CAA224CF78E2AEA879 /* ProviderProject in Frameworks */,
-				A2D79C5A26B880E61269DBF4 /* ProviderPromptSuggestion in Frameworks */,
-				7BCC499475E98F32D9B49098 /* ProviderRailView in Frameworks */,
-				DB4473EE1FCA6BE553FCCD47 /* ProviderRootView in Frameworks */,
-				09174790A3ECB3F2C6B20C9F /* ProviderSkill in Frameworks */,
-				33A61D62D3C69E2BE76A1A8D /* ProviderStorage in Frameworks */,
-				5E09E6652E0F6E695E53B8F2 /* ProviderTheme in Frameworks */,
-				BF02814DED811B47E429D845 /* ProviderUninstall in Frameworks */,
-				13D62EB6397842DE2851785D /* PluginAbout in Frameworks */,
-				3074AD76631B76D175B5887A /* PluginConversationList in Frameworks */,
-				A4B5BF362DDA0FCD126585F1 /* PluginConversationNew in Frameworks */,
-				486921C2AB13FA48C4535177 /* PluginSettingGeneral in Frameworks */,
-				387923FEFC34D6C0FB988D04 /* PluginSettingView in Frameworks */,
-				C1997CA9718FC805706BE390 /* PluginThemeManager in Frameworks */,
-				3796B623ED24E83819155C7A /* PluginThemePack in Frameworks */,
-				43A86390DE9E93CC0E42BEDC /* PluginChatFileAttachment in Frameworks */,
-				65DF8F24D8D01C7FC2AB9026 /* PluginChatScreenshot in Frameworks */,
-				7F4BA473DBC8C8C348478CE6 /* PluginConversationBehavior in Frameworks */,
-				D74020CD7CC920A3CA7190E2 /* PluginConversationCacheHitRate in Frameworks */,
-				5D05C2576372B49C1C701EF1 /* PluginConversationElapsedTime in Frameworks */,
-				72183197AA5B251DB7CA8856 /* PluginConversationExport in Frameworks */,
-				98A68A204714181B77D91DD7 /* PluginConversationFork in Frameworks */,
-				24B883CA51A7D18DB14D9F45 /* PluginConversationInput in Frameworks */,
-				AC782057C65EE4F4EE1660D8 /* PluginConversationMode in Frameworks */,
-				D51E8B667C01AA8BF6CEE5AA /* PluginConversationSpeed in Frameworks */,
-				03CF5D4A04D18D889F4E1FD7 /* PluginConversationState in Frameworks */,
-				DC60D31ADE0C1B8CF0385F24 /* PluginConversationStats in Frameworks */,
-				BC44382BE9C7A9B6B594969F /* PluginConversationTitle in Frameworks */,
-				86719E5A20A018479144DF5F /* PluginConversationTokenUsage in Frameworks */,
-				F4D8B3B240D6FC8AB81CAECF /* PluginConversationVerbosity in Frameworks */,
-				C60DB2EE172C0BF780FC525C /* PluginLLMContext in Frameworks */,
-				063CC5FF05E2CB4B19F3BA57 /* PluginLLMProviderOpenAI in Frameworks */,
-				2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderSettings in Frameworks */,
-				13BBFC547B88EB015EDD5F78 /* PluginMessageListStandard in Frameworks */,
-				8B86832091F88F0C32A909BD /* PluginMessageRenderer in Frameworks */,
-				E4AD5D6785EAA957EB4B9BEC /* PluginMessageSender in Frameworks */,
-				E925B5FFC034F4B5BAA3A057 /* PluginModelSelector in Frameworks */,
-				B4104AC809F58DCF497261C3 /* PluginSkill in Frameworks */,
-				BC26B9C7D29EEF0ACF545DEC /* PluginToolActivity in Frameworks */,
-				1D2D0CD4D4E6194B94E1D301 /* PluginLLMProviderAiRouter in Frameworks */,
-				163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAliyun in Frameworks */,
-				5EA7D731A49AA23607CABA69 /* PluginLLMProviderAnthropic in Frameworks */,
-				C2850C4F9257F3D2D2858ABA /* PluginLLMProviderCommandCode in Frameworks */,
-				845DECBF4CA33015AC6C1E5F /* PluginLLMProviderDeepSeek in Frameworks */,
-				ED947628D522C976981C6ED4 /* PluginLLMProviderFeifeimiao in Frameworks */,
-				92E1C51351113DD6284B009B /* PluginLLMProviderFlyMux in Frameworks */,
-				60F4B25826D1D66B14B96F1D /* PluginLLMProviderHappyCode in Frameworks */,
-				7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHyperAPI in Frameworks */,
-				9385D8AD59E3487EA69230ED /* PluginLLMProviderKimiCode in Frameworks */,
-				E9679DA6AD03AB109128CB65 /* PluginLLMProviderLPgpt in Frameworks */,
-				4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderMegaLLM in Frameworks */,
-				4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMiniMax in Frameworks */,
-				2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderOpenCode in Frameworks */,
-				3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenRouter in Frameworks */,
-				DFA8FB798931391624653827 /* PluginLLMProviderStepFun in Frameworks */,
-				FF5492886CFD4A9CB0976830 /* PluginLLMProviderSublyx in Frameworks */,
-				55D2D6D6E6A353F16E8E660E /* PluginLLMProviderTencent in Frameworks */,
-				62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderXiaomi in Frameworks */,
-				F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXybbz in Frameworks */,
-				DDF56F10A594BE94E393E99A /* PluginLLMProviderZhipu in Frameworks */,
-				511BBAE48E052352CE0666BC /* LumiThemePack in Frameworks */,
-				365DD03CD215632148A6CC77 /* PluginAliyunOSS in Frameworks */,
-				0641A4F3C91851C215F37E08 /* PluginChatEmptyState in Frameworks */,
-				C070920268092A89400338B6 /* ProviderExternalFile in Frameworks */,
-				116B193623AF19F280A321BD /* ProviderLegacyData in Frameworks */,
-				4F0054B43F7F76A85C273100 /* ProviderWebServer in Frameworks */,
+				2D90C1A6438F4E8A5E5A7572 /* Sparkle in Frameworks */,
+				BADD1C935C35A7DFEADEE020 /* LumiFactory in Frameworks */,
+				D719E11530E663E7EB953C35 /* KernelCore in Frameworks */,
+				C6EC59809FDAED0A4042D51C /* WorkbenchRootView in Frameworks */,
+				11598042D9A0A733CD2EB58F /* KitLLM in Frameworks */,
+				90268355C365840642D68157 /* LumiUI in Frameworks */,
+				8249D23F72AA15E5564AA641 /* ProviderSettingView in Frameworks */,
+				24B68E6F41451DD3F47E42A2 /* ProviderToolManager in Frameworks */,
+				C397B29F2026BDEAA56ECCB3 /* ProviderAgentLoop in Frameworks */,
+				50F1FE0AA462B6F80A933DE0 /* ProviderConversationInputBlock in Frameworks */,
+				48DFA572D5AFC8872BE11D38 /* ProviderLifecycleHooks in Frameworks */,
+				76753AE76FB8CC5E29BDBA53 /* ProviderLLMContext in Frameworks */,
+				F7E1A514612AB34ABDDCAF79 /* ProviderLLMManager in Frameworks */,
+				CF120049A47D822262B22CA0 /* ProviderMessage in Frameworks */,
+				69126F3E62E1E7941153C794 /* ProviderMessageRendering in Frameworks */,
+				AB0D58402C05538C9F6AE5E3 /* ProviderMessageStreaming in Frameworks */,
+				E49E9357C6A850DA843A3407 /* ProviderPromptSuggestionExecutor in Frameworks */,
+				F5B46A79ABE0432B1527DBE0 /* ProviderActivityBar in Frameworks */,
+				0634EAB110F8F53F6F1177D3 /* ProviderAgentRules in Frameworks */,
+				ED5DADE31397B7C1818A9851 /* ProviderChatSection in Frameworks */,
+				6B13422343EFEE633DFC65E3 /* ProviderCommand in Frameworks */,
+				41B29047BC9185345C61C79A /* ProviderContentView in Frameworks */,
+				6536C247EE80073730C321E7 /* ProviderConversation in Frameworks */,
+				B8781C17926442AC41DF3B02 /* ProviderConversationInput in Frameworks */,
+				5A68F45BD78C025C25D3C82F /* ProviderDeveloperMode in Frameworks */,
+				6CA3FED38557BB386EB68B2A /* ProviderDocsView in Frameworks */,
+				37B98141CA1F6B0EE1663702 /* ProviderIdleTime in Frameworks */,
+				089DD7CAA224CF78E2AEA879 /* ProviderNetwork in Frameworks */,
+				A2D79C5A26B880E61269DBF4 /* ProviderProject in Frameworks */,
+				7BCC499475E98F32D9B49098 /* ProviderPromptSuggestion in Frameworks */,
+				DB4473EE1FCA6BE553FCCD47 /* ProviderRailView in Frameworks */,
+				09174790A3ECB3F2C6B20C9F /* ProviderRootView in Frameworks */,
+				33A61D62D3C69E2BE76A1A8D /* ProviderSkill in Frameworks */,
+				5E09E6652E0F6E695E53B8F2 /* ProviderStorage in Frameworks */,
+				BF02814DED811B47E429D845 /* ProviderTheme in Frameworks */,
+				13D62EB6397842DE2851785D /* ProviderUninstall in Frameworks */,
+				3074AD76631B76D175B5887A /* PluginAbout in Frameworks */,
+				A4B5BF362DDA0FCD126585F1 /* PluginConversationList in Frameworks */,
+				486921C2AB13FA48C4535177 /* PluginConversationNew in Frameworks */,
+				387923FEFC34D6C0FB988D04 /* PluginSettingGeneral in Frameworks */,
+				C1997CA9718FC805706BE390 /* PluginSettingView in Frameworks */,
+				3796B623ED24E83819155C7A /* PluginThemeManager in Frameworks */,
+				43A86390DE9E93CC0E42BEDC /* PluginThemePack in Frameworks */,
+				65DF8F24D8D01C7FC2AB9026 /* PluginChatFileAttachment in Frameworks */,
+				7F4BA473DBC8C8C348478CE6 /* PluginChatScreenshot in Frameworks */,
+				D74020CD7CC920A3CA7190E2 /* PluginConversationBehavior in Frameworks */,
+				5D05C2576372B49C1C701EF1 /* PluginConversationCacheHitRate in Frameworks */,
+				72183197AA5B251DB7CA8856 /* PluginConversationElapsedTime in Frameworks */,
+				98A68A204714181B77D91DD7 /* PluginConversationExport in Frameworks */,
+				24B883CA51A7D18DB14D9F45 /* PluginConversationFork in Frameworks */,
+				AC782057C65EE4F4EE1660D8 /* PluginConversationInput in Frameworks */,
+				D51E8B667C01AA8BF6CEE5AA /* PluginConversationMode in Frameworks */,
+				03CF5D4A04D18D889F4E1FD7 /* PluginConversationSpeed in Frameworks */,
+				DC60D31ADE0C1B8CF0385F24 /* PluginConversationState in Frameworks */,
+				BC44382BE9C7A9B6B594969F /* PluginConversationStats in Frameworks */,
+				86719E5A20A018479144DF5F /* PluginConversationTitle in Frameworks */,
+				F4D8B3B240D6FC8AB81CAECF /* PluginConversationTokenUsage in Frameworks */,
+				C60DB2EE172C0BF780FC525C /* PluginConversationVerbosity in Frameworks */,
+				063CC5FF05E2CB4B19F3BA57 /* PluginLLMContext in Frameworks */,
+				2A1FD7C108B2E775F24C78C5 /* PluginLLMProviderOpenAI in Frameworks */,
+				13BBFC547B88EB015EDD5F78 /* PluginLLMProviderSettings in Frameworks */,
+				8B86832091F88F0C32A909BD /* PluginMessageListStandard in Frameworks */,
+				E4AD5D6785EAA957EB4B9BEC /* PluginMessageRenderer in Frameworks */,
+				E925B5FFC034F4B5BAA3A057 /* PluginMessageSender in Frameworks */,
+				B4104AC809F58DCF497261C3 /* PluginModelSelector in Frameworks */,
+				BC26B9C7D29EEF0ACF545DEC /* PluginSkill in Frameworks */,
+				1D2D0CD4D4E6194B94E1D301 /* PluginToolActivity in Frameworks */,
+				163C6C4176A889D36A0A1AF5 /* PluginLLMProviderAiRouter in Frameworks */,
+				5EA7D731A49AA23607CABA69 /* PluginLLMProviderAliyun in Frameworks */,
+				C2850C4F9257F3D2D2858ABA /* PluginLLMProviderAnthropic in Frameworks */,
+				845DECBF4CA33015AC6C1E5F /* PluginLLMProviderCommandCode in Frameworks */,
+				ED947628D522C976981C6ED4 /* PluginLLMProviderDeepSeek in Frameworks */,
+				92E1C51351113DD6284B009B /* PluginLLMProviderFeifeimiao in Frameworks */,
+				60F4B25826D1D66B14B96F1D /* PluginLLMProviderFlyMux in Frameworks */,
+				7D7C0F2656E86EA424B26F75 /* PluginLLMProviderHappyCode in Frameworks */,
+				9385D8AD59E3487EA69230ED /* PluginLLMProviderHyperAPI in Frameworks */,
+				E9679DA6AD03AB109128CB65 /* PluginLLMProviderKimiCode in Frameworks */,
+				4BF7A4D5EF58228B07FC35BE /* PluginLLMProviderLPgpt in Frameworks */,
+				4F9AB15B381F21D94D0C6E98 /* PluginLLMProviderMegaLLM in Frameworks */,
+				2E7F12770D18E4A1DDF62B84 /* PluginLLMProviderMiniMax in Frameworks */,
+				3F521910E24FC1A9EB958D6A /* PluginLLMProviderOpenCode in Frameworks */,
+				DFA8FB798931391624653827 /* PluginLLMProviderOpenRouter in Frameworks */,
+				FF5492886CFD4A9CB0976830 /* PluginLLMProviderStepFun in Frameworks */,
+				55D2D6D6E6A353F16E8E660E /* PluginLLMProviderSublyx in Frameworks */,
+				62BB6B7F5AA3B553E35EF47A /* PluginLLMProviderTencent in Frameworks */,
+				F398B5BCC60AB14CBC04B60B /* PluginLLMProviderXiaomi in Frameworks */,
+				DDF56F10A594BE94E393E99A /* PluginLLMProviderXybbz in Frameworks */,
+				511BBAE48E052352CE0666BC /* PluginLLMProviderZhipu in Frameworks */,
+				365DD03CD215632148A6CC77 /* LumiThemePack in Frameworks */,
+				0641A4F3C91851C215F37E08 /* PluginAliyunOSS in Frameworks */,
+				C070920268092A89400338B6 /* PluginChatEmptyState in Frameworks */,
+				116B193623AF19F280A321BD /* ProviderExternalFile in Frameworks */,
+				4F0054B43F7F76A85C273100 /* ProviderLegacyData in Frameworks */,
+				8EB19B406619871D5C30BB02 /* ProviderWebServer in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -269,6 +273,7 @@
 				48DA925C9CB124635B794941 /* TroveChatSuggestions.swift */,
 				A50650B849D3E12FE3FAAC53 /* TroveHostManifest.swift */,
 				52C5219D6773955F5CB1904D /* TroveProviderAssembly.swift */,
+				DAAB3D0459F9381B4D1C2FBA /* UpdateController.swift */,
 			);
 			path = TroveApp;
 			sourceTree = "<group>";
@@ -290,6 +295,7 @@
 			);
 			name = Trove;
 			packageProductDependencies = (
+				7544C918DBA31EFEEDE6A87D /* Sparkle */,
 				CA2BEEF7DAF61F4645A0CAEB /* LumiFactory */,
 				4DB2A2F05CA54E37A4EB4F2A /* KernelCore */,
 				6818CD5D0D3055F34FA372AD /* WorkbenchRootView */,
@@ -467,6 +473,7 @@
 				F1FB41718F91798CB007A7AB /* XCRemoteSwiftPackageReference "LumiSettings" */,
 				AD0D3E08FC9EFFE18C78DF45 /* XCRemoteSwiftPackageReference "LumiThemePack" */,
 				EDD2071F50B40A950944D0EC /* XCRemoteSwiftPackageReference "LumiUI" */,
+				2BA394ED6F3B4D7EE6492354 /* XCRemoteSwiftPackageReference "Sparkle" */,
 				A1397A6B09DFA54BCD62F268 /* XCLocalSwiftPackageReference "Packages/PluginAliyunOSS" */,
 				E0E68EED0D058B431E0535C8 /* XCLocalSwiftPackageReference "Packages/PluginChatEmptyState" */,
 				C7529F07F5E0D1F65E3FE29D /* XCLocalSwiftPackageReference "Packages/ProviderExternalFile" */,
@@ -504,6 +511,7 @@
 				8AAE43469E777714F5B5A622 /* TroveChatSuggestions.swift in Sources */,
 				9737C2CB94698F6076EDA930 /* TroveHostManifest.swift in Sources */,
 				FA91B0C3A03347BAA1A039B8 /* TroveProviderAssembly.swift in Sources */,
+				610270FC4DCEEBC8B625186E /* UpdateController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -812,6 +820,14 @@
 			requirement = {
 				kind = exactVersion;
 				version = 1.0.1;
+			};
+		};
+		2BA394ED6F3B4D7EE6492354 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.10.1;
 			};
 		};
 		3093B1F65D357ACC906B9A1D /* XCRemoteSwiftPackageReference "LumiProviderMessageRendering" */ = {
@@ -1413,6 +1429,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 163B960F3F39A9896FF7282F /* XCRemoteSwiftPackageReference "LumiPluginLLMProviderOpenRouter" */;
 			productName = PluginLLMProviderOpenRouter;
+		};
+		7544C918DBA31EFEEDE6A87D /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2BA394ED6F3B4D7EE6492354 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
 		};
 		7D5C07C9DA300192E3D2468E /* ProviderMessage */ = {
 			isa = XCSwiftPackageProductDependency;

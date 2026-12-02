@@ -72,7 +72,9 @@ import WorkbenchRootView
 @MainActor
 enum TroveHostManifest {
 
-    static func make() -> HostManifest {
+    static func make(
+        checkForUpdates: (@MainActor @Sendable () -> Void)? = nil
+    ) -> HostManifest {
         HostManifest(
             identity: HostIdentity(
                 appName: "Trove",
@@ -112,6 +114,7 @@ enum TroveHostManifest {
                 openExternalPath: { kernel, url in
                     _ = kernel.resolveProvider((any ExternalFileOpening).self)?.open(url)
                 },
+                checkForUpdates: checkForUpdates,
                 // AX 契约（与 Lode / Wharf 一致）：内容级 id 会被 SwiftUI 传播
                 // 遮蔽后代标识，关闭内容标识、改用 1×1 就绪标记 overlay。
                 appliesWindowContentIdentifiers: false,

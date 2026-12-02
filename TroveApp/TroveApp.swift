@@ -27,5 +27,10 @@ struct TroveApp: App {
 /// 保证视图持有的与注入 AppDelegate 的是同一个实例。
 @MainActor
 enum TroveAssembly {
-    static let bootstrapper = KernelBootstrapper(manifest: TroveHostManifest.make())
+    static let updates = UpdateController()
+    static let bootstrapper = KernelBootstrapper(
+        manifest: TroveHostManifest.make {
+            TroveAssembly.updates.checkForUpdates()
+        }
+    )
 }

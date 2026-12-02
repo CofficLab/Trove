@@ -11,5 +11,11 @@
 	<string>public.app-category.developer-tools</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>SUFeedURL</key>
+	<string>https://github.com/CofficLab/Trove/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>Ho1rOhr3y1jhtK4/NpLPOMof6MafmNKHUgUZS3215uA=</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
 </dict>
 </plist>
